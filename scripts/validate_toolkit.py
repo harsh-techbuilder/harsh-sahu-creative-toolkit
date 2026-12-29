@@ -93,7 +93,7 @@ def verify_recovery(errors):
     expected_paths = {"package_manifest": "recovery/hyperframes/package.json",
                       "package_lock": "recovery/hyperframes/package-lock.json"}
     for key, value in expected_paths.items():
-        if hf[key] != value or hashlib.sha256((ROOT / value).read_bytes()).hexdigest() != hf[f"{key}_sha256"]:
+        if hf[key] != value or hashlib.sha256((ROOT / value).read_text(encoding="utf-8-sig").encode("utf-8")).hexdigest() != hf[f"{key}_sha256"]:
             errors.append(f"HyperFrames recovery lock digest mismatch: {key}")
     package = json.loads((ROOT / expected_paths["package_manifest"]).read_text(encoding="utf-8"))
     npm = json.loads((ROOT / expected_paths["package_lock"]).read_text(encoding="utf-8"))

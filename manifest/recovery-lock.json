@@ -120,6 +120,7 @@
     "node_min": "22.19.0",
     "node_tested": "24.22.0",
     "package_manifest": "recovery/hyperframes/package.json",
+    "text_checksum_convention": "SHA256 of canonical UTF-8 text with LF line endings, independent of Windows Git autocrlf checkout.",
     "package_manifest_sha256": "119fcd40a7e52ac367599971ca636c91618f91f9b4c2e1b822e16b4766d90b68",
     "package_lock": "recovery/hyperframes/package-lock.json",
     "package_lock_sha256": "6c9766db019c4fff102087168420e7ccf1248472c81c207b0da53fe1a323033a",

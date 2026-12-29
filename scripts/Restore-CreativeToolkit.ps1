@@ -31,6 +31,16 @@ function Confirm-File([string]$Path, [string]$Hash, [long]$Bytes = -1) {
     if ($Bytes -ge 0 -and (Get-Item -LiteralPath $Path).Length -ne $Bytes) { return $false }
     return ((Get-FileHash -LiteralPath $Path -Algorithm SHA256).Hash -eq $Hash)
 }
+# npm text lock digests are canonical UTF-8/LF so a Windows autocrlf checkout is valid.
+function Confirm-TextLock([string]$Path, [string]$Hash) {
+    if (-not (Test-Path -LiteralPath $Path -PathType Leaf)) { return $false }
+    $text = [IO.File]::ReadAllText($Path,[Text.Encoding]::UTF8).Replace("`r`n","`n")
+    $hasher = [Security.Cryptography.SHA256]::Create()
+    try {
+        $actual = [BitConverter]::ToString($hasher.ComputeHash([Text.Encoding]::UTF8.GetBytes($text))).Replace('-','')
+        return ($actual -eq $Hash)
+    } finally { $hasher.Dispose() }
+}
 function Get-VerifiedArtifact($Item) {
     if ($Item.filename -ne [IO.Path]::GetFileName($Item.filename) -or $Item.sha256 -notmatch '^[a-f0-9]{64}$') {
         throw 'Unsafe or invalid artifact lock entry.'
@@ -144,9 +154,9 @@ foreach ($component in ($Components | Select-Object -Unique)) {
             foreach ($pair in @(@($lock.hyperframes.package_manifest,$lock.hyperframes.package_manifest_sha256),@($lock.hyperframes.package_lock,$lock.hyperframes.package_lock_sha256))) {
                 $src = Join-Path $repo $pair[0]
                 $out = Join-Path $target (Split-Path -Leaf $src)
-                if (-not (Confirm-File $src $pair[1])) { throw 'Public npm lock integrity mismatch.' }
+                if (-not (Confirm-TextLock $src $pair[1])) { throw 'Public npm lock integrity mismatch.' }
                 if (Test-Path -LiteralPath $out) {
-                    if (-not (Confirm-File $out $pair[1])) { throw "Existing npm file differs; preserved: $out" }
+                    if (-not (Confirm-TextLock $out $pair[1])) { throw "Existing npm file differs; preserved: $out" }
                 } else { Copy-Item -LiteralPath $src -Destination $out }
             }
             $modules = Join-Path $target 'node_modules'
