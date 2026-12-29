@@ -1,0 +1,4 @@
+interface:
+  display_name: "Realistic Character Production"
+  short_description: "Sculpt, retopology and skin for realistic rigs"
+  default_prompt: "Use $realistic-character-production to refine this existing character from the provided reference without overwriting the source."

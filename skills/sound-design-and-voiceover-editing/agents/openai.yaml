@@ -1,0 +1,4 @@
+interface:
+  display_name: "Sound Design and Voiceover Editing"
+  short_description: "Dialogue clarity, effects, timing and audio mix"
+  default_prompt: "Use $sound-design-and-voiceover-editing to synchronize this voiceover and refine the sound mix without replacing my music."

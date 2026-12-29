@@ -1,0 +1,4 @@
+interface:
+  display_name: "Facial Animation and Lip Sync"
+  short_description: "Expressive facial acting and accurate lip sync"
+  default_prompt: "Use $facial-animation-and-lip-sync to animate this character's dialogue using the supplied audio and inspect the lip timing."

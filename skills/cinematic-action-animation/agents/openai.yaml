@@ -1,0 +1,4 @@
+interface:
+  display_name: "Cinematic Action Animation"
+  short_description: "Readable action timing and shot staging"
+  default_prompt: "Use $cinematic-action-animation to stage and review this original 3D action sequence."

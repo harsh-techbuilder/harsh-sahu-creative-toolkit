@@ -1,0 +1,4 @@
+interface:
+  display_name: "2D Animation Production"
+  short_description: "Storyboard-to-animation 2D testing and polish"
+  default_prompt: "Use $2d-animation-production to plan and animate an original 2D shot with clean poses, timing and camera staging."

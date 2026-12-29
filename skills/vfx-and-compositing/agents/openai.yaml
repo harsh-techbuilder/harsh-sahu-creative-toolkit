@@ -1,0 +1,4 @@
+interface:
+  display_name: "VFX and Compositing"
+  short_description: "Shot integration, effects and clean composites"
+  default_prompt: "Use $vfx-and-compositing to integrate this CG element into the existing footage and check the composite."

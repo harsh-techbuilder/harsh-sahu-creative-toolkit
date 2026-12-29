@@ -1,0 +1,4 @@
+interface:
+  display_name: "Game and XR Asset Optimization"
+  short_description: "Real-time assets, LODs, colliders and profiling"
+  default_prompt: "Use $game-xr-asset-optimization to make this environment headset-ready and verify the target performance."

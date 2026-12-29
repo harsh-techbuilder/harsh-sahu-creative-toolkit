@@ -1,0 +1,4 @@
+interface:
+  display_name: "Blender Render Optimization"
+  short_description: "Measure and optimize Eevee and Cycles renders"
+  default_prompt: "Use $blender-render-optimization to improve render speed while retaining the approved look of this scene."

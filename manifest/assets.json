@@ -1,0 +1,300 @@
+{
+  "schema_version": 1,
+  "description": "Five exact upstream Free/approved extension releases independently catalogued. SHA-256 identifies the inspected archive and is not an upstream authenticity guarantee except where the official download specifies that digest. Four creator archives are catalogued by link only; the separately verified approved extension is included unmodified.",
+  "assets": [
+    {
+      "name": "WildGrass Free",
+      "archive": "wildgrass-1.0.0-free.zip",
+      "version": "1.0.0",
+      "blender_min": "4.2",
+      "creator": "Darksteady Studio / Jakub Ivanco",
+      "source": "https://www.patreon.com/jakubivanco3d/posts/wildgrass-free-179463094",
+      "sha256": "ba1ddb3e5c3a5471c2013fe1b192a8236a08cb9820ba897e31dbbb88d05e9d29",
+      "bytes": 9710148,
+      "entries": 75,
+      "code_license": "GPL-3.0-or-later",
+      "additional_license": "Archivo Project Authors (2020), SIL-OFL-1.1; bundled OFL.txt. Other embedded materials/nodes and dial illustrations have no separate explicit license declaration in the inspected package.",
+      "distribution": "link-only"
+    },
+    {
+      "name": "WildFog Free",
+      "archive": "fog_pro-1.1.0-free.zip",
+      "version": "1.1.0",
+      "blender_min": "4.2",
+      "creator": "Darksteady Studio / Jakub Ivanco",
+      "source": "https://www.patreon.com/jakubivanco3d/posts/wildfog-free-fog-179464508",
+      "sha256": "03027e6a8c105cbc7f88e7c683d9c81e5a66b13c2fb504284daac3ab0d9fc623",
+      "bytes": 3351231,
+      "entries": 58,
+      "code_license": "GPL-3.0-or-later",
+      "additional_license": "Archivo Project Authors (2020), SIL-OFL-1.1; bundled OFL.txt. Separate mood preview/dial art rights not independently specified.",
+      "distribution": "link-only",
+      "source_note": "Official creator Free edition post."
+    },
+    {
+      "name": "WildWater Free",
+      "archive": "wildwater-1.0.0-free.zip",
+      "version": "1.0.0",
+      "blender_min": "4.2",
+      "creator": "Darksteady Studio / Jakub Ivanco",
+      "source": "https://www.patreon.com/jakubivanco3d/posts/wildwater-free-179464834",
+      "sha256": "49b6f94cfa37be41ea8a0c618cf132791118d248f680d900d573d2667d36f440",
+      "bytes": 10969972,
+      "entries": 61,
+      "code_license": "GPL-3.0-or-later",
+      "additional_license": "Archivo Project Authors (2020), SIL-OFL-1.1; bundled OFL.txt. The NPZ picture data and dial artwork have no separately verified redistribution grant.",
+      "distribution": "link-only"
+    },
+    {
+      "name": "WildClouds Free",
+      "archive": "wildclouds-1.0.0-free.zip",
+      "version": "1.0.0",
+      "blender_min": "5.1",
+      "creator": "Darksteady Studio / Jakub Ivanco",
+      "source": "https://www.patreon.com/jakubivanco3d/posts/wildclouds-free-179465207",
+      "sha256": "1db4ee6e0e0870337ef31d0efde24bf4e6629cfab82b6004830299f98e2fbb2a",
+      "bytes": 3897128,
+      "entries": 42,
+      "code_license": "GPL-3.0-or-later",
+      "additional_license": "Archivo Project Authors (2020), SIL-OFL-1.1; bundled OFL.txt. Embedded cloud Blender library and dial illustration do not carry independently confirmed asset-specific redistribution terms.",
+      "distribution": "link-only"
+    },
+    {
+      "name": "Paint System",
+      "archive": "add-on-paint-system-v2.1.19.zip",
+      "version": "2.1.19",
+      "blender_min": "4.2",
+      "creator": "Tawan Sunflower; Blender Authors for adapted image operators",
+      "source": "https://extensions.blender.org/add-ons/paint-system/versions/?page=1",
+      "official_download": "https://extensions.blender.org/download/sha256:6c97bdea5913a134af5da7844cfc425e6ca0fbe9fa2f370904da17c008eb5ab2/add-on-paint-system-v2.1.19.zip",
+      "upstream": "https://github.com/natapol2547/paintsystem",
+      "sha256": "6c97bdea5913a134af5da7844cfc425e6ca0fbe9fa2f370904da17c008eb5ab2",
+      "bytes": 3841924,
+      "entries": 100,
+      "code_license": "GPL-3.0-or-later",
+      "additional_license": "Official Blender Extensions approved release: platform terms sections 1.1–1.3 require GPL-3.0-or-later compliance, CC0 included binary/art assets and author credits. The exact manifest credits 2024–2025 Tawan Sunflower and 2005–2025 Blender Authors. Original full GPL license is preserved.",
+      "distribution": "unmodified-official-archive",
+      "repo_path": "assets/vendor/paint-system/add-on-paint-system-v2.1.19.zip",
+      "license_path": "assets/vendor/paint-system/LICENSE.txt",
+      "policy": "https://extensions.blender.org/terms-of-service/"
+    }
+  ],
+  "additional_link_only_catalog": [
+    {
+      "name": "Comic Shader (Blender 5.3+)",
+      "creator": "Tawan Sunflower",
+      "purpose": "Stylized cel-shaded comic/anime rendering.",
+      "source": "https://tawansunflower.gumroad.com/l/comic",
+      "license_listing": "Free download; exact downstream rights not stated on public listing.",
+      "distribution": "link-only",
+      "redistribution_note": "Raw archive redistribution not established. Link only; no third-party .blend or brush files on GitHub."
+    },
+    {
+      "name": "Painterly Grass",
+      "creator": "Tawan Sunflower",
+      "purpose": "PBR-based stylized grass under dynamic lighting.",
+      "source": "https://tawansunflower.gumroad.com/l/painterly_grass",
+      "license_listing": "Free download; exact downstream rights not stated on public listing.",
+      "distribution": "link-only",
+      "redistribution_note": "Raw archive redistribution not established. Link only; no third-party .blend or brush files on GitHub."
+    },
+    {
+      "name": "Grass — Do It with Me Project File",
+      "creator": "Tawan Sunflower",
+      "purpose": "Animated grass geometry-node tutorial file.",
+      "source": "https://tawansunflower.gumroad.com/l/grass_youtube",
+      "license_listing": "Free download; exact downstream rights not stated on public listing.",
+      "distribution": "link-only",
+      "redistribution_note": "Raw archive redistribution not established. Link only; no third-party .blend or brush files on GitHub."
+    },
+    {
+      "name": "Oklab Color Mixing",
+      "creator": "Tawan Sunflower",
+      "purpose": "Perceptual color interpolation node group for shaders.",
+      "source": "https://tawansunflower.gumroad.com/l/oklab",
+      "license_listing": "Free download; exact downstream rights not stated on public listing.",
+      "distribution": "link-only",
+      "redistribution_note": "Raw archive redistribution not established. Link only; no third-party .blend or brush files on GitHub."
+    },
+    {
+      "name": "View Culling",
+      "creator": "Tawan Sunflower",
+      "purpose": "Camera-aware geometry-node culling to accelerate crowded scenes.",
+      "source": "https://tawansunflower.gumroad.com/l/view",
+      "license_listing": "Free download; exact downstream rights not stated on public listing.",
+      "distribution": "link-only",
+      "redistribution_note": "Raw archive redistribution not established. Link only; no third-party .blend or brush files on GitHub."
+    },
+    {
+      "name": "Painterly Clouds",
+      "creator": "Tawan Sunflower",
+      "purpose": "Painted cloud node group for stylized skies.",
+      "source": "https://tawansunflower.gumroad.com/l/cloud",
+      "license_listing": "Royalty Free (creator's project-use statement)",
+      "distribution": "link-only",
+      "redistribution_note": "Raw archive redistribution not established. Link only; no third-party .blend or brush files on GitHub."
+    },
+    {
+      "name": "Rain and Splashes — Do It with Me Project File",
+      "creator": "Tawan Sunflower",
+      "purpose": "Stylized animated rain and wet-surface splashes.",
+      "source": "https://tawansunflower.gumroad.com/l/rain",
+      "license_listing": "Free download; exact downstream rights not stated on public listing.",
+      "distribution": "link-only",
+      "redistribution_note": "Raw archive redistribution not established. Link only; no third-party .blend or brush files on GitHub."
+    },
+    {
+      "name": "Tree — Do It with Me Project File",
+      "creator": "Tawan Sunflower",
+      "purpose": "Tutorial project for artist-authored stylized trees.",
+      "source": "https://tawansunflower.gumroad.com/l/tree-tutorial",
+      "license_listing": "Free download; exact downstream rights not stated on public listing.",
+      "distribution": "link-only",
+      "redistribution_note": "Raw archive redistribution not established. Link only; no third-party .blend or brush files on GitHub."
+    },
+    {
+      "name": "Painterly Planes V2",
+      "creator": "Tawan Sunflower",
+      "purpose": "Painterly strokes on geometry, width/length controls and frame-stepped animation.",
+      "source": "https://tawansunflower.gumroad.com/l/blender-painterly-geo",
+      "license_listing": "Free download; exact downstream rights not stated on public listing.",
+      "distribution": "link-only",
+      "redistribution_note": "Raw archive redistribution not established. Link only; no third-party .blend or brush files on GitHub."
+    },
+    {
+      "name": "Alpha Trees",
+      "creator": "EB Adventure Photoscans",
+      "purpose": "Distant low-poly/alpha fir woodland; 10.8 MiB package.",
+      "source": "https://www.blendkit.com/asset-gallery-detail/45f8b2c9-08d1-4d0d-b3c5-80713c5b12fd/",
+      "license_listing": "CC0-1.0",
+      "distribution": "link-only",
+      "redistribution_note": "CC0 asset can be reused and redistributed under copyright law; verify exact downloaded asset and any applicable separate third-party rights."
+    },
+    {
+      "name": "Rock (Photoscanned)",
+      "creator": "Nik Kottmann",
+      "purpose": "Rugged landscape rock; 9.2 MiB, 19,347 polygons.",
+      "source": "https://www.blendkit.com/asset-gallery-detail/d861c1f2-958f-4a21-b713-a1e820db3c7b/",
+      "license_listing": "CC0-1.0",
+      "distribution": "link-only",
+      "redistribution_note": "CC0 asset can be reused and redistributed under copyright law; verify exact downloaded asset and any applicable separate third-party rights."
+    },
+    {
+      "name": "Mossy Rock",
+      "creator": "PBRPX",
+      "purpose": "Detailed mossy stone for foreground temple/forest; 156.8 MiB, use reduced textures for laptop.",
+      "source": "https://www.blendkit.com/asset-gallery-detail/387828ea-9cc8-419a-9e81-9d0ba32efd74/",
+      "license_listing": "CC0-1.0",
+      "distribution": "link-only",
+      "redistribution_note": "CC0 asset can be reused and redistributed under copyright law; verify exact downloaded asset and any applicable separate third-party rights."
+    },
+    {
+      "name": "Wood Procedural",
+      "creator": "NOVA Studio",
+      "purpose": "Small adjustable node-based wood, 74.2 KiB.",
+      "source": "https://www.blendkit.com/asset-gallery-detail/8fde31f6-9031-46ec-95ac-52c9174c7dd2/",
+      "license_listing": "CC0-1.0",
+      "distribution": "link-only",
+      "redistribution_note": "CC0 asset can be reused and redistributed under copyright law; verify exact downloaded asset and any applicable separate third-party rights."
+    },
+    {
+      "name": "Scan tree",
+      "creator": "Blendkit contributor (see asset page)",
+      "purpose": "Textured tree scan for realistic scenery; 25.1 MiB.",
+      "source": "https://www.blendkit.com/asset-gallery-detail/3346f551-7ce6-493b-9635-9ab00d34d343/",
+      "license_listing": "CC0-1.0",
+      "distribution": "link-only",
+      "redistribution_note": "CC0 asset can be reused and redistributed under copyright law; verify exact downloaded asset and any applicable separate third-party rights."
+    },
+    {
+      "name": "Forest",
+      "creator": "Free poly",
+      "purpose": "Forest environment lighting; 96 MiB.",
+      "source": "https://www.blendkit.com/asset-gallery-detail/d06c289b-b77e-4c99-bf11-32c22acc7bb0/",
+      "license_listing": "CC0-1.0",
+      "distribution": "link-only",
+      "redistribution_note": "CC0 asset can be reused and redistributed under copyright law; verify exact downloaded asset and any applicable separate third-party rights."
+    },
+    {
+      "name": "CliffWall02",
+      "creator": "Piyalak Nuchim",
+      "purpose": "Cliff wall texture for rocky river/mountains; 20.5 MiB.",
+      "source": "https://www.blendkit.com/asset-gallery-detail/052dc46a-b9ac-4de3-8701-1a8cb40e64f6/",
+      "license_listing": "Royalty Free",
+      "distribution": "link-only",
+      "redistribution_note": "Not approved for raw redistribution; free price and CC0 source photo do not establish CC0 for derived asset."
+    },
+    {
+      "name": "Ledger Stone Wall Texture, Mixed Gray",
+      "creator": "Poliigon",
+      "purpose": "Rugged grey rock wall for temples and masonry.",
+      "source": "https://www.poliigon.com/texture/ledger-stone-wall-texture-mixed-gray/7000",
+      "license_listing": "Poliigon Free License",
+      "distribution": "link-only",
+      "redistribution_note": "Allows use in personal/commercial finished works under license; raw textures/models/HDRIs must not be publicly redistributed or repackaged."
+    },
+    {
+      "name": "Soil with Weeds Texture",
+      "creator": "Poliigon",
+      "purpose": "Terrain dirt and sparse greenery.",
+      "source": "https://www.poliigon.com/texture/soil-with-weeds-texture/6987",
+      "license_listing": "Poliigon Free License",
+      "distribution": "link-only",
+      "redistribution_note": "Allows use in personal/commercial finished works under license; raw textures/models/HDRIs must not be publicly redistributed or repackaged."
+    },
+    {
+      "name": "Poplar Bark Texture",
+      "creator": "Poliigon",
+      "purpose": "Natural tree-bark detail.",
+      "source": "https://www.poliigon.com/texture/poplar-bark-texture/2985",
+      "license_listing": "Poliigon Free License",
+      "distribution": "link-only",
+      "redistribution_note": "Allows use in personal/commercial finished works under license; raw textures/models/HDRIs must not be publicly redistributed or repackaged."
+    },
+    {
+      "name": "Hazy Horizon Sunset Outdoor Sky HDRI, Pink & Orange",
+      "creator": "Poliigon",
+      "purpose": "Warm sunset lighting for cinematic clouds/landscapes.",
+      "source": "https://www.poliigon.com/hdri/hazy-horizon-sunset-outdoor-sky-hdri-pink-orange/3537",
+      "license_listing": "Poliigon Free License",
+      "distribution": "link-only",
+      "redistribution_note": "Allows use in personal/commercial finished works under license; raw textures/models/HDRIs must not be publicly redistributed or repackaged."
+    },
+    {
+      "name": "Heavily Corroded Metal Texture",
+      "creator": "Poliigon",
+      "purpose": "Decayed industrial horror props and doors.",
+      "source": "https://www.poliigon.com/texture/heavily-corroded-metal-texture/3219",
+      "license_listing": "Poliigon Free License",
+      "distribution": "link-only",
+      "redistribution_note": "Allows use in personal/commercial finished works under license; raw textures/models/HDRIs must not be publicly redistributed or repackaged."
+    },
+    {
+      "name": "Reclaimed Dutch Bond Brick Wall Texture",
+      "creator": "Poliigon",
+      "purpose": "Weathered bricks for abandoned structures.",
+      "source": "https://www.poliigon.com/texture/reclaimed-dutch-bond-brick-wall-texture/8320",
+      "license_listing": "Poliigon Free License",
+      "distribution": "link-only",
+      "redistribution_note": "Allows use in personal/commercial finished works under license; raw textures/models/HDRIs must not be publicly redistributed or repackaged."
+    },
+    {
+      "name": "Small Rocks on Dirt Texture",
+      "creator": "Poliigon",
+      "purpose": "Pebbles and dirt for paths and riverbanks.",
+      "source": "https://www.poliigon.com/texture/small-rocks-on-dirt-texture/7006",
+      "license_listing": "Poliigon Free License",
+      "distribution": "link-only",
+      "redistribution_note": "Allows use in personal/commercial finished works under license; raw textures/models/HDRIs must not be publicly redistributed or repackaged."
+    },
+    {
+      "name": "Monstera Deliciosa Plant Potted Plant Model",
+      "creator": "Poliigon",
+      "purpose": "Indoor foliage in school and architecture.",
+      "source": "https://www.poliigon.com/model/monstera-deliciosa-plant-potted-plant-model/4452",
+      "license_listing": "Poliigon Free License",
+      "distribution": "link-only",
+      "redistribution_note": "Allows use in personal/commercial finished works under license; raw textures/models/HDRIs must not be publicly redistributed or repackaged."
+    }
+  ]
+}

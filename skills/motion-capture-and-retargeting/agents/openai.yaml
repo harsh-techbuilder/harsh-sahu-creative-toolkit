@@ -1,0 +1,4 @@
+interface:
+  display_name: "Motion Capture and Retargeting"
+  short_description: "Fit and clean animation on character rigs"
+  default_prompt: "Use $motion-capture-and-retargeting to fit this walk cycle onto my existing character without foot sliding."

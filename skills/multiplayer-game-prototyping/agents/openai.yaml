@@ -1,0 +1,4 @@
+interface:
+  display_name: "Multiplayer Game Prototyping"
+  short_description: "Realtime game networking and local tests"
+  default_prompt: "Use $multiplayer-game-prototyping to plan and test multiplayer features."

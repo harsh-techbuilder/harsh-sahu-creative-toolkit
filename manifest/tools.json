@@ -1,0 +1,240 @@
+{
+  "schema_version": 1,
+  "description": "Official upstream reference links only. No third-party content is bundled or redistributed. Check current versions and terms before use.",
+  "tools": [
+    {
+      "name": "Blender",
+      "purpose": "Core 3D production",
+      "source": "https://www.blender.org/download/",
+      "license_note": "GPL; see https://www.blender.org/about/license/"
+    },
+    {
+      "name": "Easy Tree",
+      "purpose": "Procedural trees and foliage",
+      "source": "https://extensions.blender.org/add-ons/easy-tree/",
+      "license_note": "Consult listed extension license and package terms."
+    },
+    {
+      "name": "AutoCam Free",
+      "purpose": "Editable camera paths and rigs",
+      "source": "https://extensions.blender.org/add-ons/autocam/",
+      "license_note": "Consult listed extension license and package terms."
+    },
+    {
+      "name": "Relay",
+      "purpose": "Non-destructive modeling",
+      "source": "https://extensions.hugemenace.co/relay",
+      "license_note": "Creator terms apply; no package copied."
+    },
+    {
+      "name": "Select Pro",
+      "purpose": "Topology-aware selection",
+      "source": "https://extensions.hugemenace.co/select-pro",
+      "license_note": "Creator terms apply; no package copied."
+    },
+    {
+      "name": "UVen",
+      "purpose": "UV packing and texture baking",
+      "source": "https://extensions.hugemenace.co/uven",
+      "license_note": "Creator terms apply; no package copied."
+    },
+    {
+      "name": "Material Maker",
+      "purpose": "Procedural PBR texture generation",
+      "source": "https://materialmaker.org/",
+      "license_note": "Consult official release and source license."
+    },
+    {
+      "name": "AC9 Cloth Sim",
+      "purpose": "Garment pattern and cloth simulation",
+      "source": "https://github.com/openfashion-labs/ac9_cloth_sim",
+      "license_note": "Consult official code, runtime and dependency licenses; alpha software."
+    },
+    {
+      "name": "WildGrass Free",
+      "purpose": "Procedural grass and moss",
+      "source": "https://www.patreon.com/jakubivanco3d/posts/wildgrass-free-179463094",
+      "license_note": "Download from creator; package license and terms govern; no gated files copied."
+    },
+    {
+      "name": "Rigify",
+      "purpose": "Rig creation",
+      "source": "https://docs.blender.org/manual/en/latest/addons/rigging/rigify/index.html",
+      "license_note": "Consult official Blender extension/package license."
+    },
+    {
+      "name": "Node Wrangler",
+      "purpose": "Node workflow",
+      "source": "https://extensions.blender.org/add-ons/node-wrangler/",
+      "license_note": "Consult official Blender extension/package license."
+    },
+    {
+      "name": "Blender Retarget",
+      "purpose": "Skeletal retargeting",
+      "source": "https://extensions.blender.org/add-ons/retarget/",
+      "license_note": "Consult official Blender extension/package license."
+    },
+    {
+      "name": "MPFB",
+      "purpose": "Human model workflow",
+      "source": "https://github.com/makehumancommunity/mpfb2",
+      "license_note": "Consult repository and model/asset terms separately."
+    },
+    {
+      "name": "Sapling Tree Gen",
+      "purpose": "Procedural trees",
+      "source": "https://extensions.blender.org/add-ons/sapling-tree-gen/",
+      "license_note": "Consult official Blender extension/package license."
+    },
+    {
+      "name": "Extra Mesh Objects",
+      "purpose": "Modeling primitives",
+      "source": "https://extensions.blender.org/add-ons/extra-mesh-objects/",
+      "license_note": "Consult official Blender extension/package license."
+    },
+    {
+      "name": "Grease Pencil Tools",
+      "purpose": "2D animation utilities",
+      "source": "https://extensions.blender.org/add-ons/grease-pencil-tools/",
+      "license_note": "Consult official Blender extension/package license."
+    },
+    {
+      "name": "Scatter Objects",
+      "purpose": "Object scattering",
+      "source": "https://extensions.blender.org/add-ons/scatter-objects/",
+      "license_note": "Consult official Blender extension/package license."
+    },
+    {
+      "name": "LoopTools",
+      "purpose": "Mesh topology tools",
+      "source": "https://extensions.blender.org/add-ons/looptools/",
+      "license_note": "Consult official Blender extension/package license."
+    },
+    {
+      "name": "BlenderKit",
+      "purpose": "Asset library",
+      "source": "https://www.blenderkit.com/",
+      "license_note": "Account, per-asset license and commercial-use restrictions vary."
+    },
+    {
+      "name": "Poliigon",
+      "purpose": "PBR textures and assets",
+      "source": "https://help.poliigon.com/en/articles/6342599-poliigon-blender-addon",
+      "license_note": "Account and per-asset terms apply."
+    },
+    {
+      "name": "Blender MCP",
+      "purpose": "Local AI-assisted Blender workflow",
+      "source": "https://github.com/ahujasid/mcp-for-blender",
+      "license_note": "Consult upstream license; maintain authorized local-only integration."
+    },
+    {
+      "name": "Blender Bridge",
+      "purpose": "AI-assisted Blender bridge",
+      "source": "https://blenderbridge.com/",
+      "license_note": "Consult provider terms and connection security."
+    },
+    {
+      "name": "Comic Shader",
+      "purpose": "Creator-authored toon shader",
+      "source": "https://tawansunflower.gumroad.com/l/comic?layout=profile",
+      "license_note": "Creator distribution/claim and license; free is not redistribution permission."
+    },
+    {
+      "name": "Cap",
+      "purpose": "Screen capture and timelapse",
+      "source": "https://github.com/CapSoftware/Cap",
+      "license_note": "Consult release license; recording subjects and consent matter."
+    },
+    {
+      "name": "AppFlowy",
+      "purpose": "Creative project organization",
+      "source": "https://github.com/AppFlowy-IO/AppFlowy/releases",
+      "license_note": "Consult upstream source and edition terms."
+    },
+    {
+      "name": "GNM Head",
+      "purpose": "Parametric 3D head and facial prediction research",
+      "source": "https://github.com/google/GNM",
+      "license_note": "Consult repository and model licenses separately; CPU shape is distinct from prediction."
+    },
+    {
+      "name": "3D Animator Lite",
+      "purpose": "Procedural animation toolkit",
+      "source": "https://github.com/codesiddhant/3d-animator-lite",
+      "license_note": "Independent upstream only; code and assets not copied."
+    },
+    {
+      "name": "Just Add Z",
+      "purpose": "3D animation and motion-fitting workflow",
+      "source": "https://github.com/lurkar/just-add-z",
+      "license_note": "Independent upstream only; code and assets not copied."
+    },
+    {
+      "name": "Wan Animate",
+      "purpose": "Optional high-VRAM video animation",
+      "source": "https://github.com/Wan-Video/Wan2.2",
+      "license_note": "Consult official code and model licenses; resource-intensive."
+    },
+    {
+      "name": "Pixal3D",
+      "purpose": "Optional image-to-3D research",
+      "source": "https://github.com/TencentARC/Pixal3D",
+      "license_note": "Consult code, weights and output terms; resource-intensive."
+    },
+    {
+      "name": "Direct3D-V3",
+      "purpose": "Optional image-to-3D research",
+      "source": "https://github.com/DreamTechAI/Direct3D-V3",
+      "license_note": "Code and optional preprocessing models have separate terms."
+    },
+    {
+      "name": "GEM-X",
+      "purpose": "Optional motion-estimation research",
+      "source": "https://github.com/NVlabs/GEM-X",
+      "license_note": "Consult NVIDIA model licenses and dependency terms."
+    },
+    {
+      "name": "TRELLIS.2",
+      "purpose": "Optional image-to-3D high-memory model",
+      "source": "https://github.com/microsoft/TRELLIS.2",
+      "license_note": "Consult code/weights terms and documented GPU memory requirements."
+    },
+    {
+      "name": "KeenTools FaceBuilder",
+      "purpose": "Photo-based digital-double workflow",
+      "source": "https://keentools.io/download/facebuilder-for-blender",
+      "license_note": "Trial/subscription and provider terms apply."
+    },
+    {
+      "name": "RenderMan",
+      "purpose": "Optional renderer",
+      "source": "https://renderman.pixar.com/tech-specs",
+      "license_note": "Non-commercial edition does not imply commercial-use rights; check host/GPU compatibility."
+    },
+    {
+      "name": "WildFog Free",
+      "purpose": "Procedural environment extension",
+      "source": "https://www.patreon.com/jakubivanco3d/posts/wildfog-free-fog-179464508",
+      "license_note": "GPL-3.0-or-later; see manifest/assets.json for separate asset terms and distribution decision."
+    },
+    {
+      "name": "WildWater Free",
+      "purpose": "Procedural environment extension",
+      "source": "https://www.patreon.com/jakubivanco3d/posts/wildwater-free-179464834",
+      "license_note": "GPL-3.0-or-later; see manifest/assets.json for separate asset terms and distribution decision."
+    },
+    {
+      "name": "WildClouds Free",
+      "purpose": "Procedural environment extension",
+      "source": "https://www.patreon.com/jakubivanco3d/posts/wildclouds-free-179465207",
+      "license_note": "GPL-3.0-or-later; see manifest/assets.json for separate asset terms and distribution decision."
+    },
+    {
+      "name": "Paint System",
+      "purpose": "Layer-based texture painting",
+      "source": "https://extensions.blender.org/add-ons/paint-system/versions/?page=1",
+      "license_note": "GPL-3.0-or-later; see manifest/assets.json for separate asset terms and distribution decision."
+    }
+  ]
+}

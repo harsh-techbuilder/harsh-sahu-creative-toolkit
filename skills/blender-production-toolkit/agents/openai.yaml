@@ -1,0 +1,4 @@
+interface:
+  display_name: "Blender Production Toolkit"
+  short_description: "Model, texture and animate Blender scenes"
+  default_prompt: "Use $blender-production-toolkit to build and verify this Blender scene using available tools."
