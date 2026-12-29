@@ -24,6 +24,7 @@ This guide is a recipe, not an unattended installer. It does not require externa
 | Assets | BlenderKit, Poliigon | Download only an authorized asset, confirm license and texture portability |
 | Local AI connection | Blender MCP or Blender Bridge | Verify expected local connection in a disposable scene; test an action |
 | Parametric head | GNM Head | Use upstream CPU shape example and export a synthetic neutral mesh; photo fitting requires separate verification |
+| Photo-based digital double | KeenTools FaceBuilder (optional trial/subscription) | Install a compatible Blender Pack and matching Core after accepting the provider terms; create a neutral head in a disposable scene, then separately test fitting authorized photos and texture reconstruction |
 | Documentation/timelapse | Cap, AppFlowy | Record a short non-private sample and inspect playback; create a sample task board |
 | Code motion graphics | HyperFrames and FFmpeg | Render a silent original vertical shot, verify frame count and check opening, middle and closing frames |
 | Captions | whisper.cpp (small CPU model), FFmpeg | Transcribe synthetic speech locally, verify transcript and subtitle timing before use |
@@ -32,6 +33,8 @@ This guide is a recipe, not an unattended installer. It does not require externa
 ## 3. External tools and AI models
 
 The manifest also records optional or deferred models, links and companion workflows. Use the provider's official documentation to assess OS, GPU, memory, runtime, and output licensing. A 4 GB consumer GPU is a poor starting point for recent high-VRAM video/mesh-generation models; avoid installing multi-gigabyte models blindly. Check runtime and mesh export with official public demo inputs before using private inputs. A browser demo's output is not automatically a commercial asset.
+
+For optional KeenTools FaceBuilder, the [2026.4 release](https://keentools.io/news/2026-4) officially supports Blender 5.3. Obtain the matching Blender Pack and Core from the [official download page](https://keentools.io/download/facebuilder-for-blender) and read the [EULA](https://link.keentools.io/eula). The provider's 15-day trial starts on first launch with the plug-in installed; do not install it before deciding to start the trial. A scoped test verified Core 2026.4.0 and creation of a neutral mesh (18,024 vertices, 17,978 polygons). It does not establish accuracy of photo fitting, textures or animation. No proprietary package, Core, trial files or test mesh are redistributed here.
 
 For a licensed asset library or creator-released file, obtain it directly through the legitimate vendor account. Never mirror a gated ZIP, paid asset, model weight or copyrighted recording into this toolkit. For AI integration, retain local-only access if possible; don't make a server publicly accessible as part of routine setup.
 

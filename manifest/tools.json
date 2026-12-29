@@ -207,7 +207,9 @@
       "name": "KeenTools FaceBuilder",
       "purpose": "Photo-based digital-double workflow",
       "source": "https://keentools.io/download/facebuilder-for-blender",
-      "license_note": "Trial/subscription and provider terms apply."
+      "license_note": "15-day trial/subscription and provider EULA apply; the proprietary KeenTools Core, packages and test model are not bundled. See https://link.keentools.io/eula.",
+      "compatibility": "Official KeenTools 2026.4 release supports Blender 5.3: https://keentools.io/news/2026-4",
+      "verification": "KeenTools Blender Pack and matching Core 2026.4.0 loaded in Blender 5.3 after restart. The standard Add Head operator created a neutral test mesh with 18,024 vertices and 17,978 polygons. Photo fitting, texture reconstruction and animation are not validated by this test."
     },
     {
       "name": "RenderMan",
