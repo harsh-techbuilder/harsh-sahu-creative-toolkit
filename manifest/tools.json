@@ -54,7 +54,8 @@
       "name": "WildGrass Free",
       "purpose": "Procedural grass and moss",
       "source": "https://www.patreon.com/jakubivanco3d/posts/wildgrass-free-179463094",
-      "license_note": "Download from creator; package license and terms govern; no gated files copied."
+      "license_note": "Download from creator; package license and terms govern; no gated files copied.",
+      "verification": "Blender 5.3 meadow, moss and animated growth keys tested."
     },
     {
       "name": "Rigify",
@@ -138,7 +139,8 @@
       "name": "Comic Shader",
       "purpose": "Creator-authored toon shader",
       "source": "https://tawansunflower.gumroad.com/l/comic?layout=profile",
-      "license_note": "Creator distribution/claim and license; free is not redistribution permission."
+      "license_note": "Creator distribution/claim and license; free is not redistribution permission.",
+      "verification": "Authorized exact creator asset tested and rendered in Blender 5.3; link only."
     },
     {
       "name": "Cap",
@@ -156,7 +158,8 @@
       "name": "GNM Head",
       "purpose": "Parametric 3D head and facial prediction research",
       "source": "https://github.com/google/GNM",
-      "license_note": "Consult repository and model licenses separately; CPU shape is distinct from prediction."
+      "license_note": "Consult repository and model licenses separately; CPU shape is distinct from prediction.",
+      "verification": "CPU neutral-shape export, photo prediction on upstream public example, and 50-step iterative fit completed; resulting mesh 17,821 vertices and 35,324 triangles. Models/weights/sample photos are not bundled."
     },
     {
       "name": "3D Animator Lite",
@@ -216,25 +219,29 @@
       "name": "WildFog Free",
       "purpose": "Procedural environment extension",
       "source": "https://www.patreon.com/jakubivanco3d/posts/wildfog-free-fog-179464508",
-      "license_note": "GPL-3.0-or-later; see manifest/assets.json for separate asset terms and distribution decision."
+      "license_note": "GPL-3.0-or-later; see manifest/assets.json for separate asset terms and distribution decision.",
+      "verification": "Blender 5.3 functional fog-domain/material smoke test passed."
     },
     {
       "name": "WildWater Free",
       "purpose": "Procedural environment extension",
       "source": "https://www.patreon.com/jakubivanco3d/posts/wildwater-free-179464834",
-      "license_note": "GPL-3.0-or-later; see manifest/assets.json for separate asset terms and distribution decision."
+      "license_note": "GPL-3.0-or-later; see manifest/assets.json for separate asset terms and distribution decision.",
+      "verification": "Blender 5.3 water surface creation passed (2,016 vertices)."
     },
     {
       "name": "WildClouds Free",
       "purpose": "Procedural environment extension",
       "source": "https://www.patreon.com/jakubivanco3d/posts/wildclouds-free-179465207",
-      "license_note": "GPL-3.0-or-later; see manifest/assets.json for separate asset terms and distribution decision."
+      "license_note": "GPL-3.0-or-later; see manifest/assets.json for separate asset terms and distribution decision.",
+      "verification": "Blender 5.3 draft cloud-generation smoke test passed; final render not performed."
     },
     {
       "name": "Paint System",
       "purpose": "Layer-based texture painting",
       "source": "https://extensions.blender.org/add-ons/paint-system/versions/?page=1",
-      "license_note": "GPL-3.0-or-later; see manifest/assets.json for separate asset terms and distribution decision."
+      "license_note": "GPL-3.0-or-later; see manifest/assets.json for separate asset terms and distribution decision.",
+      "verification": "Blender 5.3 paint material/shader group smoke test passed."
     }
   ]
 }

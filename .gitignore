@@ -36,3 +36,12 @@ config.local.*
 
 # Exact reviewed GPL/CC0 upstream archive only
 !assets/vendor/paint-system/add-on-paint-system-v2.1.19.zip
+
+# Exact verified CC0 assets only
+*.exr
+!assets/vendor/blendkit-cc0/alpha-trees_1K_74659ede-ba2a-4421-af02-e7ec79cc161b.blend
+!assets/vendor/blendkit-cc0/rock-photoscanned_1K_c7224681-64de-499a-ab00-83eed882c0e7.blend
+!assets/vendor/blendkit-cc0/mossy-rock_1K_fcccc20c-c4d7-4799-af20-eb8bf99f4a7d.blend
+!assets/vendor/blendkit-cc0/wood-procedural_3cf10131-e5ce-4b3f-9dcf-3946adecad63.blend
+!assets/vendor/blendkit-cc0/scan-tree_1K_a95c0f06-46ed-41cb-a1a6-935f191b2718.blend
+!assets/vendor/blendkit-cc0/forest_1K_2b2b59b2-0adb-4347-8226-731ea7a49e67.exr

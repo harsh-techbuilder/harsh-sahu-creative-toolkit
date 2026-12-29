@@ -1,0 +1,14 @@
+# Unmodified Blendkit CC0 assets
+
+These six original files are included byte-for-byte, using the CC0 1.0 Public Domain Dedication. The uploader/creator is credited even where attribution is not required. Source: public Blendkit asset pages and official license identification (cc_zero). See https://www.blendkit.com/docs/licenses/ and https://creativecommons.org/publicdomain/zero/1.0/. CC0 does not waive unrelated third-party claims or imply endorsement. No ownership of these works is claimed by Harsh Sahu.
+
+| Asset | Creator | Upstream source | Exact file | SHA-256 | Bytes |
+|---|---|---|---|---|---|
+| Alpha Trees | EB Adventure Photoscans | [Official asset](https://www.blendkit.com/asset-gallery-detail/45f8b2c9-08d1-4d0d-b3c5-80713c5b12fd/) | [alpha-trees_1K_74659ede-ba2a-4421-af02-e7ec79cc161b.blend](alpha-trees_1K_74659ede-ba2a-4421-af02-e7ec79cc161b.blend) | 9fadb0744003aeae2e96773e7fdf47d9e917df8f04a000e8beddafc02b26a8e2 | 2424495 |
+| Rock (Photoscanned) | Nik Kottmann | [Official asset](https://www.blendkit.com/asset-gallery-detail/d861c1f2-958f-4a21-b713-a1e820db3c7b/) | [rock-photoscanned_1K_c7224681-64de-499a-ab00-83eed882c0e7.blend](rock-photoscanned_1K_c7224681-64de-499a-ab00-83eed882c0e7.blend) | 1f952c52bd6143472abebb9e9fea5c259fd0fba9f578e9587ec006a66679352b | 1410918 |
+| Mossy Rock | PBRPX | [Official asset](https://www.blendkit.com/asset-gallery-detail/387828ea-9cc8-419a-9e81-9d0ba32efd74/) | [mossy-rock_1K_fcccc20c-c4d7-4799-af20-eb8bf99f4a7d.blend](mossy-rock_1K_fcccc20c-c4d7-4799-af20-eb8bf99f4a7d.blend) | 489fb1b3ef20df0be02502a233bb1d27af8bd8f4f4452bcbaf349e803c4d29aa | 3008516 |
+| Wood Procedural | NOVA Studio | [Official asset](https://www.blendkit.com/asset-gallery-detail/8fde31f6-9031-46ec-95ac-52c9174c7dd2/) | [wood-procedural_3cf10131-e5ce-4b3f-9dcf-3946adecad63.blend](wood-procedural_3cf10131-e5ce-4b3f-9dcf-3946adecad63.blend) | 0cdd8e7ca32739097b52d6a7cb1ff6bd87d4ecce46a5030121e7c114913cf6da | 76022 |
+| Scan tree | Blendkit contributor (see asset page) | [Official asset](https://www.blendkit.com/asset-gallery-detail/3346f551-7ce6-493b-9635-9ab00d34d343/) | [scan-tree_1K_a95c0f06-46ed-41cb-a1a6-935f191b2718.blend](scan-tree_1K_a95c0f06-46ed-41cb-a1a6-935f191b2718.blend) | 10711d733eaa68cf7b71f2e16b3f6a608faefad9b2bdb8cf44ce5964d265cd99 | 5105901 |
+| Forest | Free poly | [Official asset](https://www.blendkit.com/asset-gallery-detail/d06c289b-b77e-4c99-bf11-32c22acc7bb0/) | [forest_1K_2b2b59b2-0adb-4347-8226-731ea7a49e67.exr](forest_1K_2b2b59b2-0adb-4347-8226-731ea7a49e67.exr) | 3ac7a8273029c39528ec2f33aa012dbfe4778e2a400f4a68452b59ab89858115 | 775766 |
+
+All files validated against the exact download SHA-256 and inspected for loadability and external dependencies. The version identifiers and resolution variants are in manifest/assets.json. Royalty Free CliffWall02 is not included; acquire it from its official page under its license.

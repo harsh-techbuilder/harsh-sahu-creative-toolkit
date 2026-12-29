@@ -1,6 +1,6 @@
 # Harsh Sahu Creative Toolkit
 
-A source-only creative production toolkit for Blender, original animation, filmmaking, sound editing, and game/XR asset workflows. It contains twelve reusable, independently written Codex skills and a reproducible manual setup guide with direct vendor sources.
+A source-focused creative production toolkit for Blender, original animation, filmmaking, sound editing, and game/XR asset workflows. It contains twelve reusable, independently written Codex skills and a reproducible manual setup guide with direct vendor sources.
 
 ## What's included
 
@@ -39,7 +39,11 @@ The installer copies only the twelve known skill directories. Existing directori
 
 ## Set up creative applications
 
-See [Setup guide](docs/SETUP.md) and [official-source manifest](manifest/tools.json). Every third-party tool is an optional upstream dependency; obtain software and assets from its official source. Check current compatibility and licensing, choose only needed tools and test small scenes. See the [creator asset catalog](docs/ASSET_CATALOG.md) for five reviewed releases, including an unmodified approved Paint System archive under its upstream license. Other creator packages are linked only. No user account credentials, model weights, commercial projects or source footage are included.
+See [Setup guide](docs/SETUP.md) and [official-source manifest](manifest/tools.json). Every third-party tool is an optional upstream dependency; obtain software and assets from its official source. Check current compatibility and licensing, choose only needed tools and test small scenes. See the [creator asset catalog](docs/ASSET_CATALOG.md) for 29 reviewed listings, including the unmodified approved Paint System archive and six exact CC0 Blendkit downloads. The four Wild add-ons and nine creator-claimed Gumroad products are link-only. [Asset attribution](assets/vendor/blendkit-cc0/ATTRIBUTION.md) and the [asset manifest](manifest/assets.json) provide original creator credits, official links, version IDs and checksums. No user account credentials, model weights, commercial projects or source footage are included.
+
+## Local smoke-test results
+
+Blender 5.3 tests passed for WildFog, WildWater, WildClouds (draft cloud creation, no final render) and Paint System. The creator Comic Shader produced a successful test render. GNM CPU photo prediction and iterative fitting using an upstream sample completed and exported a mesh with 17,821 vertices and 35,324 triangles. These are scoped local validation results, not a guarantee for every project or computer; no GNM weights or sample media are included.
 
 ## Validate
 
@@ -51,4 +55,4 @@ This checks package structure, source links and common accidental disclosure pat
 
 ## License and attribution
 
-See [NOTICE](NOTICE.md). Third-party software remains under its own license. Original documentation and scripts are separate from the explicitly identified third-party GPL/CC0 archive. Publishing a repository publicly does not automatically grant redistribution or commercial-use rights to any referenced software.
+See [NOTICE](NOTICE.md). Third-party software remains under its own license. Original documentation and scripts are separate from the explicitly identified third-party GPL/CC0 archive and six CC0 asset files. Publishing a repository publicly does not automatically grant redistribution or commercial-use rights to any referenced software.

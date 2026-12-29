@@ -22,33 +22,37 @@ Download packages from their official links (or use the included, verified Paint
 
 No paid or full editions, third-party model weights, private reference assets or personal downloads/receipts are included. Original authors retain their rights and licenses.
 
-## Additional catalog references (link only)
+## Verified local setup results
 
-These are public listings and reported license categories, not verified downloaded packages. Review the exact item license when acquiring it. CC0-listed entries still require checking any separate third-party rights; no raw assets are imported here.
+WildFog, WildWater, WildClouds and Paint System passed clean-start registration and functional Blender 5.3 smoke tests. See the [manifest](../manifest/assets.json) for the specific test limits, including WildClouds draft creation without rendering. WildGrass meadow/moss and growth keys also passed. Nine Gumroad products were acquired through the authorized creator route, but their files remain link-only because raw redistribution permission is not established; the exact creator Comic Shader successfully rendered a sample in Blender 5.3.
 
-| Item and source | Creator | Listed license | Purpose |
-|---|---|---|---|
-| [Comic Shader (Blender 5.3+)](https://tawansunflower.gumroad.com/l/comic) | Tawan Sunflower | Free download; exact downstream rights not stated on public listing. | Stylized cel-shaded comic/anime rendering. |
-| [Painterly Grass](https://tawansunflower.gumroad.com/l/painterly_grass) | Tawan Sunflower | Free download; exact downstream rights not stated on public listing. | PBR-based stylized grass under dynamic lighting. |
-| [Grass — Do It with Me Project File](https://tawansunflower.gumroad.com/l/grass_youtube) | Tawan Sunflower | Free download; exact downstream rights not stated on public listing. | Animated grass geometry-node tutorial file. |
-| [Oklab Color Mixing](https://tawansunflower.gumroad.com/l/oklab) | Tawan Sunflower | Free download; exact downstream rights not stated on public listing. | Perceptual color interpolation node group for shaders. |
-| [View Culling](https://tawansunflower.gumroad.com/l/view) | Tawan Sunflower | Free download; exact downstream rights not stated on public listing. | Camera-aware geometry-node culling to accelerate crowded scenes. |
-| [Painterly Clouds](https://tawansunflower.gumroad.com/l/cloud) | Tawan Sunflower | Royalty Free (creator's project-use statement) | Painted cloud node group for stylized skies. |
-| [Rain and Splashes — Do It with Me Project File](https://tawansunflower.gumroad.com/l/rain) | Tawan Sunflower | Free download; exact downstream rights not stated on public listing. | Stylized animated rain and wet-surface splashes. |
-| [Tree — Do It with Me Project File](https://tawansunflower.gumroad.com/l/tree-tutorial) | Tawan Sunflower | Free download; exact downstream rights not stated on public listing. | Tutorial project for artist-authored stylized trees. |
-| [Painterly Planes V2](https://tawansunflower.gumroad.com/l/blender-painterly-geo) | Tawan Sunflower | Free download; exact downstream rights not stated on public listing. | Painterly strokes on geometry, width/length controls and frame-stepped animation. |
-| [Alpha Trees](https://www.blendkit.com/asset-gallery-detail/45f8b2c9-08d1-4d0d-b3c5-80713c5b12fd/) | EB Adventure Photoscans | CC0-1.0 | Distant low-poly/alpha fir woodland; 10.8 MiB package. |
-| [Rock (Photoscanned)](https://www.blendkit.com/asset-gallery-detail/d861c1f2-958f-4a21-b713-a1e820db3c7b/) | Nik Kottmann | CC0-1.0 | Rugged landscape rock; 9.2 MiB, 19,347 polygons. |
-| [Mossy Rock](https://www.blendkit.com/asset-gallery-detail/387828ea-9cc8-419a-9e81-9d0ba32efd74/) | PBRPX | CC0-1.0 | Detailed mossy stone for foreground temple/forest; 156.8 MiB, use reduced textures for laptop. |
-| [Wood Procedural](https://www.blendkit.com/asset-gallery-detail/8fde31f6-9031-46ec-95ac-52c9174c7dd2/) | NOVA Studio | CC0-1.0 | Small adjustable node-based wood, 74.2 KiB. |
-| [Scan tree](https://www.blendkit.com/asset-gallery-detail/3346f551-7ce6-493b-9635-9ab00d34d343/) | Blendkit contributor (see asset page) | CC0-1.0 | Textured tree scan for realistic scenery; 25.1 MiB. |
-| [Forest](https://www.blendkit.com/asset-gallery-detail/d06c289b-b77e-4c99-bf11-32c22acc7bb0/) | Free poly | CC0-1.0 | Forest environment lighting; 96 MiB. |
-| [CliffWall02](https://www.blendkit.com/asset-gallery-detail/052dc46a-b9ac-4de3-8701-1a8cb40e64f6/) | Piyalak Nuchim | Royalty Free | Cliff wall texture for rocky river/mountains; 20.5 MiB. |
-| [Ledger Stone Wall Texture, Mixed Gray](https://www.poliigon.com/texture/ledger-stone-wall-texture-mixed-gray/7000) | Poliigon | Poliigon Free License | Rugged grey rock wall for temples and masonry. |
-| [Soil with Weeds Texture](https://www.poliigon.com/texture/soil-with-weeds-texture/6987) | Poliigon | Poliigon Free License | Terrain dirt and sparse greenery. |
-| [Poplar Bark Texture](https://www.poliigon.com/texture/poplar-bark-texture/2985) | Poliigon | Poliigon Free License | Natural tree-bark detail. |
-| [Hazy Horizon Sunset Outdoor Sky HDRI, Pink & Orange](https://www.poliigon.com/hdri/hazy-horizon-sunset-outdoor-sky-hdri-pink-orange/3537) | Poliigon | Poliigon Free License | Warm sunset lighting for cinematic clouds/landscapes. |
-| [Heavily Corroded Metal Texture](https://www.poliigon.com/texture/heavily-corroded-metal-texture/3219) | Poliigon | Poliigon Free License | Decayed industrial horror props and doors. |
-| [Reclaimed Dutch Bond Brick Wall Texture](https://www.poliigon.com/texture/reclaimed-dutch-bond-brick-wall-texture/8320) | Poliigon | Poliigon Free License | Weathered bricks for abandoned structures. |
-| [Small Rocks on Dirt Texture](https://www.poliigon.com/texture/small-rocks-on-dirt-texture/7006) | Poliigon | Poliigon Free License | Pebbles and dirt for paths and riverbanks. |
-| [Monstera Deliciosa Plant Potted Plant Model](https://www.poliigon.com/model/monstera-deliciosa-plant-potted-plant-model/4452) | Poliigon | Poliigon Free License | Indoor foliage in school and architecture. |
+## Additional catalog
+
+Six exact Blendkit CC0 releases are included unmodified. Creator, public source, version, resolution, size and SHA-256 are recorded in the [manifest](../manifest/assets.json); review [their separate attribution](../assets/vendor/blendkit-cc0/ATTRIBUTION.md). Use native Blender append/import workflows where appropriate. These packages were tested for opening and external dependencies; this is not a guarantee of suitability or fitness for a particular scene. The nine Gumroad products, CliffWall02 and the other licensed listings remain links only. Check current license and any separate rights when acquiring them.
+
+| Item and source | Creator | Listed license | Purpose | Distribution |
+|---|---|---|---|---|---|
+| [Comic Shader (Blender 5.3+)](https://tawansunflower.gumroad.com/l/comic) | Tawan Sunflower | Free download; exact downstream rights not stated on public listing. | Stylized cel-shaded comic/anime rendering. | Creator download verified; link only |
+| [Painterly Grass](https://tawansunflower.gumroad.com/l/painterly_grass) | Tawan Sunflower | Free download; exact downstream rights not stated on public listing. | PBR-based stylized grass under dynamic lighting. | Creator download verified; link only |
+| [Grass — Do It with Me Project File](https://tawansunflower.gumroad.com/l/grass_youtube) | Tawan Sunflower | Free download; exact downstream rights not stated on public listing. | Animated grass geometry-node tutorial file. | Creator download verified; link only |
+| [Oklab Color Mixing](https://tawansunflower.gumroad.com/l/oklab) | Tawan Sunflower | Free download; exact downstream rights not stated on public listing. | Perceptual color interpolation node group for shaders. | Creator download verified; link only |
+| [View Culling](https://tawansunflower.gumroad.com/l/view) | Tawan Sunflower | Free download; exact downstream rights not stated on public listing. | Camera-aware geometry-node culling to accelerate crowded scenes. | Creator download verified; link only |
+| [Painterly Clouds](https://tawansunflower.gumroad.com/l/cloud) | Tawan Sunflower | Royalty Free (creator's project-use statement) | Painted cloud node group for stylized skies. | Creator download verified; link only |
+| [Rain and Splashes — Do It with Me Project File](https://tawansunflower.gumroad.com/l/rain) | Tawan Sunflower | Free download; exact downstream rights not stated on public listing. | Stylized animated rain and wet-surface splashes. | Creator download verified; link only |
+| [Tree — Do It with Me Project File](https://tawansunflower.gumroad.com/l/tree-tutorial) | Tawan Sunflower | Free download; exact downstream rights not stated on public listing. | Tutorial project for artist-authored stylized trees. | Creator download verified; link only |
+| [Painterly Planes V2](https://tawansunflower.gumroad.com/l/blender-painterly-geo) | Tawan Sunflower | Free download; exact downstream rights not stated on public listing. | Painterly strokes on geometry, width/length controls and frame-stepped animation. | Creator download verified; link only |
+| [Alpha Trees](https://www.blendkit.com/asset-gallery-detail/45f8b2c9-08d1-4d0d-b3c5-80713c5b12fd/) | EB Adventure Photoscans | CC0-1.0 | Distant woodland with alpha foliage. | [Exact CC0 file](../assets/vendor/blendkit-cc0/alpha-trees_1K_74659ede-ba2a-4421-af02-e7ec79cc161b.blend) |
+| [Rock (Photoscanned)](https://www.blendkit.com/asset-gallery-detail/d861c1f2-958f-4a21-b713-a1e820db3c7b/) | Nik Kottmann | CC0-1.0 | Photoscanned landscape rock. | [Exact CC0 file](../assets/vendor/blendkit-cc0/rock-photoscanned_1K_c7224681-64de-499a-ab00-83eed882c0e7.blend) |
+| [Mossy Rock](https://www.blendkit.com/asset-gallery-detail/387828ea-9cc8-419a-9e81-9d0ba32efd74/) | PBRPX | CC0-1.0 | Mossy foreground stone. | [Exact CC0 file](../assets/vendor/blendkit-cc0/mossy-rock_1K_fcccc20c-c4d7-4799-af20-eb8bf99f4a7d.blend) |
+| [Wood Procedural](https://www.blendkit.com/asset-gallery-detail/8fde31f6-9031-46ec-95ac-52c9174c7dd2/) | NOVA Studio | CC0-1.0 | Node-based wood material. | [Exact CC0 file](../assets/vendor/blendkit-cc0/wood-procedural_3cf10131-e5ce-4b3f-9dcf-3946adecad63.blend) |
+| [Scan tree](https://www.blendkit.com/asset-gallery-detail/3346f551-7ce6-493b-9635-9ab00d34d343/) | Blendkit contributor (see asset page) | CC0-1.0 | Textured tree scan. | [Exact CC0 file](../assets/vendor/blendkit-cc0/scan-tree_1K_a95c0f06-46ed-41cb-a1a6-935f191b2718.blend) |
+| [Forest](https://www.blendkit.com/asset-gallery-detail/d06c289b-b77e-4c99-bf11-32c22acc7bb0/) | Free poly | CC0-1.0 | Forest environment lighting. | [Exact CC0 file](../assets/vendor/blendkit-cc0/forest_1K_2b2b59b2-0adb-4347-8226-731ea7a49e67.exr) |
+| [CliffWall02](https://www.blendkit.com/asset-gallery-detail/052dc46a-b9ac-4de3-8701-1a8cb40e64f6/) | Piyalak Nuchim | Royalty Free | Cliff wall texture for rocky river/mountains; 20.5 MiB. | Royalty Free; link only |
+| [Ledger Stone Wall Texture, Mixed Gray](https://www.poliigon.com/texture/ledger-stone-wall-texture-mixed-gray/7000) | Poliigon | Poliigon Free License | Rugged grey rock wall for temples and masonry. | Link only |
+| [Soil with Weeds Texture](https://www.poliigon.com/texture/soil-with-weeds-texture/6987) | Poliigon | Poliigon Free License | Terrain dirt and sparse greenery. | Link only |
+| [Poplar Bark Texture](https://www.poliigon.com/texture/poplar-bark-texture/2985) | Poliigon | Poliigon Free License | Natural tree-bark detail. | Link only |
+| [Hazy Horizon Sunset Outdoor Sky HDRI, Pink & Orange](https://www.poliigon.com/hdri/hazy-horizon-sunset-outdoor-sky-hdri-pink-orange/3537) | Poliigon | Poliigon Free License | Warm sunset lighting for cinematic clouds/landscapes. | Link only |
+| [Heavily Corroded Metal Texture](https://www.poliigon.com/texture/heavily-corroded-metal-texture/3219) | Poliigon | Poliigon Free License | Decayed industrial horror props and doors. | Link only |
+| [Reclaimed Dutch Bond Brick Wall Texture](https://www.poliigon.com/texture/reclaimed-dutch-bond-brick-wall-texture/8320) | Poliigon | Poliigon Free License | Weathered bricks for abandoned structures. | Link only |
+| [Small Rocks on Dirt Texture](https://www.poliigon.com/texture/small-rocks-on-dirt-texture/7006) | Poliigon | Poliigon Free License | Pebbles and dirt for paths and riverbanks. | Link only |
+| [Monstera Deliciosa Plant Potted Plant Model](https://www.poliigon.com/model/monstera-deliciosa-plant-potted-plant-model/4452) | Poliigon | Poliigon Free License | Indoor foliage in school and architecture. | Link only |

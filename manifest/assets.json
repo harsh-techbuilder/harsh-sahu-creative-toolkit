@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "description": "Five exact upstream Free/approved extension releases independently catalogued. SHA-256 identifies the inspected archive and is not an upstream authenticity guarantee except where the official download specifies that digest. Four creator archives are catalogued by link only; the separately verified approved extension is included unmodified.",
+  "description": "Five reviewed extension releases, six verified official CC0 asset files, and 18 other source-linked listings. Four Wild archives and restricted creator downloads remain linked only; unmodified Paint System and six explicitly CC0 files are included.",
   "assets": [
     {
       "name": "WildGrass Free",
@@ -14,7 +14,8 @@
       "entries": 75,
       "code_license": "GPL-3.0-or-later",
       "additional_license": "Archivo Project Authors (2020), SIL-OFL-1.1; bundled OFL.txt. Other embedded materials/nodes and dial illustrations have no separate explicit license declaration in the inspected package.",
-      "distribution": "link-only"
+      "distribution": "link-only",
+      "verification": "Blender 5.3: Passed meadow/moss and growth key smoke tests."
     },
     {
       "name": "WildFog Free",
@@ -29,7 +30,8 @@
       "code_license": "GPL-3.0-or-later",
       "additional_license": "Archivo Project Authors (2020), SIL-OFL-1.1; bundled OFL.txt. Separate mood preview/dial art rights not independently specified.",
       "distribution": "link-only",
-      "source_note": "Official creator Free edition post."
+      "source_note": "Official creator Free edition post.",
+      "verification": "Blender 5.3: Passed clean-start registration and volumetric fog domain/material creation."
     },
     {
       "name": "WildWater Free",
@@ -43,7 +45,8 @@
       "entries": 61,
       "code_license": "GPL-3.0-or-later",
       "additional_license": "Archivo Project Authors (2020), SIL-OFL-1.1; bundled OFL.txt. The NPZ picture data and dial artwork have no separately verified redistribution grant.",
-      "distribution": "link-only"
+      "distribution": "link-only",
+      "verification": "Blender 5.3: Passed clean-start registration and water surface generation: 2,016 vertices, one geometry modifier."
     },
     {
       "name": "WildClouds Free",
@@ -57,7 +60,8 @@
       "entries": 42,
       "code_license": "GPL-3.0-or-later",
       "additional_license": "Archivo Project Authors (2020), SIL-OFL-1.1; bundled OFL.txt. Embedded cloud Blender library and dial illustration do not carry independently confirmed asset-specific redistribution terms.",
-      "distribution": "link-only"
+      "distribution": "link-only",
+      "verification": "Blender 5.3: Passed clean-start registration and draft-mode cloud creation (six clouds); final render not performed."
     },
     {
       "name": "Paint System",
@@ -76,10 +80,11 @@
       "distribution": "unmodified-official-archive",
       "repo_path": "assets/vendor/paint-system/add-on-paint-system-v2.1.19.zip",
       "license_path": "assets/vendor/paint-system/LICENSE.txt",
-      "policy": "https://extensions.blender.org/terms-of-service/"
+      "policy": "https://extensions.blender.org/terms-of-service/",
+      "verification": "Blender 5.3: Passed clean-start registration and paint material/shader group creation."
     }
   ],
-  "additional_link_only_catalog": [
+  "additional_catalog": [
     {
       "name": "Comic Shader (Blender 5.3+)",
       "creator": "Tawan Sunflower",
@@ -87,7 +92,9 @@
       "source": "https://tawansunflower.gumroad.com/l/comic",
       "license_listing": "Free download; exact downstream rights not stated on public listing.",
       "distribution": "link-only",
-      "redistribution_note": "Raw archive redistribution not established. Link only; no third-party .blend or brush files on GitHub."
+      "redistribution_note": "Raw archive redistribution not established. Link only; no third-party .blend or brush files on GitHub.",
+      "acquisition_status": "Authorized creator download independently verified; retained locally, link only here.",
+      "verification": "Original creator asset installed and rendered successfully in Blender 5.3 test scene."
     },
     {
       "name": "Painterly Grass",
@@ -96,7 +103,8 @@
       "source": "https://tawansunflower.gumroad.com/l/painterly_grass",
       "license_listing": "Free download; exact downstream rights not stated on public listing.",
       "distribution": "link-only",
-      "redistribution_note": "Raw archive redistribution not established. Link only; no third-party .blend or brush files on GitHub."
+      "redistribution_note": "Raw archive redistribution not established. Link only; no third-party .blend or brush files on GitHub.",
+      "acquisition_status": "Authorized creator download independently verified; retained locally, link only here."
     },
     {
       "name": "Grass — Do It with Me Project File",
@@ -105,7 +113,8 @@
       "source": "https://tawansunflower.gumroad.com/l/grass_youtube",
       "license_listing": "Free download; exact downstream rights not stated on public listing.",
       "distribution": "link-only",
-      "redistribution_note": "Raw archive redistribution not established. Link only; no third-party .blend or brush files on GitHub."
+      "redistribution_note": "Raw archive redistribution not established. Link only; no third-party .blend or brush files on GitHub.",
+      "acquisition_status": "Authorized creator download independently verified; retained locally, link only here."
     },
     {
       "name": "Oklab Color Mixing",
@@ -114,7 +123,8 @@
       "source": "https://tawansunflower.gumroad.com/l/oklab",
       "license_listing": "Free download; exact downstream rights not stated on public listing.",
       "distribution": "link-only",
-      "redistribution_note": "Raw archive redistribution not established. Link only; no third-party .blend or brush files on GitHub."
+      "redistribution_note": "Raw archive redistribution not established. Link only; no third-party .blend or brush files on GitHub.",
+      "acquisition_status": "Authorized creator download independently verified; retained locally, link only here."
     },
     {
       "name": "View Culling",
@@ -123,7 +133,8 @@
       "source": "https://tawansunflower.gumroad.com/l/view",
       "license_listing": "Free download; exact downstream rights not stated on public listing.",
       "distribution": "link-only",
-      "redistribution_note": "Raw archive redistribution not established. Link only; no third-party .blend or brush files on GitHub."
+      "redistribution_note": "Raw archive redistribution not established. Link only; no third-party .blend or brush files on GitHub.",
+      "acquisition_status": "Authorized creator download independently verified; retained locally, link only here."
     },
     {
       "name": "Painterly Clouds",
@@ -132,7 +143,8 @@
       "source": "https://tawansunflower.gumroad.com/l/cloud",
       "license_listing": "Royalty Free (creator's project-use statement)",
       "distribution": "link-only",
-      "redistribution_note": "Raw archive redistribution not established. Link only; no third-party .blend or brush files on GitHub."
+      "redistribution_note": "Raw archive redistribution not established. Link only; no third-party .blend or brush files on GitHub.",
+      "acquisition_status": "Authorized creator download independently verified; retained locally, link only here."
     },
     {
       "name": "Rain and Splashes — Do It with Me Project File",
@@ -141,7 +153,8 @@
       "source": "https://tawansunflower.gumroad.com/l/rain",
       "license_listing": "Free download; exact downstream rights not stated on public listing.",
       "distribution": "link-only",
-      "redistribution_note": "Raw archive redistribution not established. Link only; no third-party .blend or brush files on GitHub."
+      "redistribution_note": "Raw archive redistribution not established. Link only; no third-party .blend or brush files on GitHub.",
+      "acquisition_status": "Authorized creator download independently verified; retained locally, link only here."
     },
     {
       "name": "Tree — Do It with Me Project File",
@@ -150,7 +163,8 @@
       "source": "https://tawansunflower.gumroad.com/l/tree-tutorial",
       "license_listing": "Free download; exact downstream rights not stated on public listing.",
       "distribution": "link-only",
-      "redistribution_note": "Raw archive redistribution not established. Link only; no third-party .blend or brush files on GitHub."
+      "redistribution_note": "Raw archive redistribution not established. Link only; no third-party .blend or brush files on GitHub.",
+      "acquisition_status": "Authorized creator download independently verified; retained locally, link only here."
     },
     {
       "name": "Painterly Planes V2",
@@ -159,61 +173,110 @@
       "source": "https://tawansunflower.gumroad.com/l/blender-painterly-geo",
       "license_listing": "Free download; exact downstream rights not stated on public listing.",
       "distribution": "link-only",
-      "redistribution_note": "Raw archive redistribution not established. Link only; no third-party .blend or brush files on GitHub."
+      "redistribution_note": "Raw archive redistribution not established. Link only; no third-party .blend or brush files on GitHub.",
+      "acquisition_status": "Authorized creator download independently verified; retained locally, link only here."
     },
     {
       "name": "Alpha Trees",
       "creator": "EB Adventure Photoscans",
-      "purpose": "Distant low-poly/alpha fir woodland; 10.8 MiB package.",
+      "purpose": "Distant woodland with alpha foliage.",
       "source": "https://www.blendkit.com/asset-gallery-detail/45f8b2c9-08d1-4d0d-b3c5-80713c5b12fd/",
       "license_listing": "CC0-1.0",
-      "distribution": "link-only",
-      "redistribution_note": "CC0 asset can be reused and redistributed under copyright law; verify exact downloaded asset and any applicable separate third-party rights."
+      "distribution": "unmodified-cc0-asset",
+      "redistribution_note": "Exact official CC0 download, copied byte-for-byte after content validation; original author and public source credited. No separate rights implied.",
+      "repo_path": "assets/vendor/blendkit-cc0/alpha-trees_1K_74659ede-ba2a-4421-af02-e7ec79cc161b.blend",
+      "sha256": "9fadb0744003aeae2e96773e7fdf47d9e917df8f04a000e8beddafc02b26a8e2",
+      "bytes": 2424495,
+      "asset_base_id": "45f8b2c9-08d1-4d0d-b3c5-80713c5b12fd",
+      "asset_version_id": "13ba2cc0-5228-475f-a92b-b58ac00d1b0e",
+      "source_download_resolution": "resolution_1K",
+      "license_evidence": "Public asset page and official API CC0 (cc_zero) identifier; https://www.blendkit.com/docs/licenses/ ; https://creativecommons.org/publicdomain/zero/1.0/",
+      "verification": "Blender content inspected: no missing/external file images, linked libraries or embedded text scripts; opened successfully."
     },
     {
       "name": "Rock (Photoscanned)",
       "creator": "Nik Kottmann",
-      "purpose": "Rugged landscape rock; 9.2 MiB, 19,347 polygons.",
+      "purpose": "Photoscanned landscape rock.",
       "source": "https://www.blendkit.com/asset-gallery-detail/d861c1f2-958f-4a21-b713-a1e820db3c7b/",
       "license_listing": "CC0-1.0",
-      "distribution": "link-only",
-      "redistribution_note": "CC0 asset can be reused and redistributed under copyright law; verify exact downloaded asset and any applicable separate third-party rights."
+      "distribution": "unmodified-cc0-asset",
+      "redistribution_note": "Exact official CC0 download, copied byte-for-byte after content validation; original author and public source credited. No separate rights implied.",
+      "repo_path": "assets/vendor/blendkit-cc0/rock-photoscanned_1K_c7224681-64de-499a-ab00-83eed882c0e7.blend",
+      "sha256": "1f952c52bd6143472abebb9e9fea5c259fd0fba9f578e9587ec006a66679352b",
+      "bytes": 1410918,
+      "asset_base_id": "d861c1f2-958f-4a21-b713-a1e820db3c7b",
+      "asset_version_id": "100a3f74-3c1b-49b4-aaf3-662ba5b7dd1d",
+      "source_download_resolution": "resolution_1K",
+      "license_evidence": "Public asset page and official API CC0 (cc_zero) identifier; https://www.blendkit.com/docs/licenses/ ; https://creativecommons.org/publicdomain/zero/1.0/",
+      "verification": "Blender content inspected: no missing/external file images, linked libraries or embedded text scripts; opened successfully."
     },
     {
       "name": "Mossy Rock",
       "creator": "PBRPX",
-      "purpose": "Detailed mossy stone for foreground temple/forest; 156.8 MiB, use reduced textures for laptop.",
+      "purpose": "Mossy foreground stone.",
       "source": "https://www.blendkit.com/asset-gallery-detail/387828ea-9cc8-419a-9e81-9d0ba32efd74/",
       "license_listing": "CC0-1.0",
-      "distribution": "link-only",
-      "redistribution_note": "CC0 asset can be reused and redistributed under copyright law; verify exact downloaded asset and any applicable separate third-party rights."
+      "distribution": "unmodified-cc0-asset",
+      "redistribution_note": "Exact official CC0 download, copied byte-for-byte after content validation; original author and public source credited. No separate rights implied.",
+      "repo_path": "assets/vendor/blendkit-cc0/mossy-rock_1K_fcccc20c-c4d7-4799-af20-eb8bf99f4a7d.blend",
+      "sha256": "489fb1b3ef20df0be02502a233bb1d27af8bd8f4f4452bcbaf349e803c4d29aa",
+      "bytes": 3008516,
+      "asset_base_id": "387828ea-9cc8-419a-9e81-9d0ba32efd74",
+      "asset_version_id": "f67e3213-183d-4c52-abbe-d28596d05d36",
+      "source_download_resolution": "resolution_1K",
+      "license_evidence": "Public asset page and official API CC0 (cc_zero) identifier; https://www.blendkit.com/docs/licenses/ ; https://creativecommons.org/publicdomain/zero/1.0/",
+      "verification": "Blender content inspected: no missing/external file images, linked libraries or embedded text scripts; opened successfully."
     },
     {
       "name": "Wood Procedural",
       "creator": "NOVA Studio",
-      "purpose": "Small adjustable node-based wood, 74.2 KiB.",
+      "purpose": "Node-based wood material.",
       "source": "https://www.blendkit.com/asset-gallery-detail/8fde31f6-9031-46ec-95ac-52c9174c7dd2/",
       "license_listing": "CC0-1.0",
-      "distribution": "link-only",
-      "redistribution_note": "CC0 asset can be reused and redistributed under copyright law; verify exact downloaded asset and any applicable separate third-party rights."
+      "distribution": "unmodified-cc0-asset",
+      "redistribution_note": "Exact official CC0 download, copied byte-for-byte after content validation; original author and public source credited. No separate rights implied.",
+      "repo_path": "assets/vendor/blendkit-cc0/wood-procedural_3cf10131-e5ce-4b3f-9dcf-3946adecad63.blend",
+      "sha256": "0cdd8e7ca32739097b52d6a7cb1ff6bd87d4ecce46a5030121e7c114913cf6da",
+      "bytes": 76022,
+      "asset_base_id": "8fde31f6-9031-46ec-95ac-52c9174c7dd2",
+      "asset_version_id": "5bab3d71-2eb8-4f33-aa4f-b498306ca3e1",
+      "source_download_resolution": "blend",
+      "license_evidence": "Public asset page and official API CC0 (cc_zero) identifier; https://www.blendkit.com/docs/licenses/ ; https://creativecommons.org/publicdomain/zero/1.0/",
+      "verification": "Blender content inspected: no missing/external file images, linked libraries or embedded text scripts; opened successfully."
     },
     {
       "name": "Scan tree",
       "creator": "Blendkit contributor (see asset page)",
-      "purpose": "Textured tree scan for realistic scenery; 25.1 MiB.",
+      "purpose": "Textured tree scan.",
       "source": "https://www.blendkit.com/asset-gallery-detail/3346f551-7ce6-493b-9635-9ab00d34d343/",
       "license_listing": "CC0-1.0",
-      "distribution": "link-only",
-      "redistribution_note": "CC0 asset can be reused and redistributed under copyright law; verify exact downloaded asset and any applicable separate third-party rights."
+      "distribution": "unmodified-cc0-asset",
+      "redistribution_note": "Exact official CC0 download, copied byte-for-byte after content validation; original author and public source credited. No separate rights implied.",
+      "repo_path": "assets/vendor/blendkit-cc0/scan-tree_1K_a95c0f06-46ed-41cb-a1a6-935f191b2718.blend",
+      "sha256": "10711d733eaa68cf7b71f2e16b3f6a608faefad9b2bdb8cf44ce5964d265cd99",
+      "bytes": 5105901,
+      "asset_base_id": "3346f551-7ce6-493b-9635-9ab00d34d343",
+      "asset_version_id": "d196ac70-a678-41d3-966c-157de5d0c549",
+      "source_download_resolution": "resolution_1K",
+      "license_evidence": "Public asset page and official API CC0 (cc_zero) identifier; https://www.blendkit.com/docs/licenses/ ; https://creativecommons.org/publicdomain/zero/1.0/",
+      "verification": "Blender content inspected: no missing/external file images, linked libraries or embedded text scripts; opened successfully."
     },
     {
       "name": "Forest",
       "creator": "Free poly",
-      "purpose": "Forest environment lighting; 96 MiB.",
+      "purpose": "Forest environment lighting.",
       "source": "https://www.blendkit.com/asset-gallery-detail/d06c289b-b77e-4c99-bf11-32c22acc7bb0/",
       "license_listing": "CC0-1.0",
-      "distribution": "link-only",
-      "redistribution_note": "CC0 asset can be reused and redistributed under copyright law; verify exact downloaded asset and any applicable separate third-party rights."
+      "distribution": "unmodified-cc0-asset",
+      "redistribution_note": "Exact official CC0 download, copied byte-for-byte after content validation; original author and public source credited. No separate rights implied.",
+      "repo_path": "assets/vendor/blendkit-cc0/forest_1K_2b2b59b2-0adb-4347-8226-731ea7a49e67.exr",
+      "sha256": "3ac7a8273029c39528ec2f33aa012dbfe4778e2a400f4a68452b59ab89858115",
+      "bytes": 775766,
+      "asset_base_id": "d06c289b-b77e-4c99-bf11-32c22acc7bb0",
+      "asset_version_id": "4af53336-5c7c-4c78-8860-3ff2cd6422f3",
+      "source_download_resolution": "resolution_1K",
+      "license_evidence": "Public asset page and official API CC0 (cc_zero) identifier; https://www.blendkit.com/docs/licenses/ ; https://creativecommons.org/publicdomain/zero/1.0/",
+      "verification": "Image load passed: 1024 x 512, 4 channels."
     },
     {
       "name": "CliffWall02",
@@ -222,7 +285,8 @@
       "source": "https://www.blendkit.com/asset-gallery-detail/052dc46a-b9ac-4de3-8701-1a8cb40e64f6/",
       "license_listing": "Royalty Free",
       "distribution": "link-only",
-      "redistribution_note": "Not approved for raw redistribution; free price and CC0 source photo do not establish CC0 for derived asset."
+      "redistribution_note": "Not approved for raw redistribution; free price and CC0 source photo do not establish CC0 for derived asset.",
+      "acquisition_status": "Official download inspected; Royalty Free, retained locally and not redistributed."
     },
     {
       "name": "Ledger Stone Wall Texture, Mixed Gray",
