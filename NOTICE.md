@@ -1,6 +1,6 @@
 # Attribution and licensing notice
 
-The twelve Harsh Sahu toolkit skills, setup guide, installer and validator are original project materials. No explicit open-source license grant is made for these toolkit materials by this notice; the repository owner may choose a separate license before granting reuse rights.
+The fourteen Harsh Sahu toolkit skills, setup guide, installer and validator are original project materials. No explicit open-source license grant is made for these toolkit materials by this notice; the repository owner may choose a separate license before granting reuse rights.
 
 The software, products, brands and links in the manifest identify independent upstream projects. Harsh Sahu is not represented as their owner, publisher or official partner. License terms remain with each upstream provider. A download offered for free, a free trial, a noncommercial license and an open-source license are not interchangeable. Check the terms governing each application, plug-in, model, weight, texture, AI output and asset before redistributing it or using it commercially.
 

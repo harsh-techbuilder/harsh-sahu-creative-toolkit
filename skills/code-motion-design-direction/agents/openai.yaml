@@ -1,0 +1,4 @@
+interface:
+  display_name: "Code Motion Design Direction"
+  short_description: "Art-direct purposeful code-based motion graphics"
+  default_prompt: "Use $code-motion-design-direction to design and render an original coded motion graphic with strong visual hierarchy, deliberate timing and a verified preview."

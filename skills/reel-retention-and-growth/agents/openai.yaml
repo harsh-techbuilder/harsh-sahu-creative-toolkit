@@ -1,0 +1,4 @@
+interface:
+  display_name: "Reel Retention and Growth"
+  short_description: "Story hooks, discovery and measurable retention"
+  default_prompt: "Use $reel-retention-and-growth to improve this short video's hook, caption and retention strategy, and propose a measurable experiment without posting it."

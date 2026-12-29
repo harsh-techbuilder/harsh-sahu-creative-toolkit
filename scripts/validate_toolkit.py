@@ -7,7 +7,7 @@ import sys
 import zipfile
 
 ROOT = Path(__file__).resolve().parents[1]
-NAMES = ["blender-production-toolkit","cinematic-action-animation","multiplayer-game-prototyping","cinematic-script-and-storyboard","2d-animation-production","facial-animation-and-lip-sync","motion-capture-and-retargeting","vfx-and-compositing","realistic-character-production","sound-design-and-voiceover-editing","blender-render-optimization","game-xr-asset-optimization"]
+NAMES = ["blender-production-toolkit","cinematic-action-animation","multiplayer-game-prototyping","cinematic-script-and-storyboard","2d-animation-production","facial-animation-and-lip-sync","motion-capture-and-retargeting","vfx-and-compositing","realistic-character-production","sound-design-and-voiceover-editing","blender-render-optimization","game-xr-asset-optimization", "code-motion-design-direction", "reel-retention-and-growth"]
 ALLOWED = {".md", ".yaml", ".json", ".ps1", ".py"}
 VENDOR_PREFIX = "assets/vendor/paint-system/"
 VENDOR_ZIP = VENDOR_PREFIX + "add-on-paint-system-v2.1.19.zip"

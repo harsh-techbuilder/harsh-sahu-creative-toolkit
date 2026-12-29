@@ -18,7 +18,9 @@ $names = @(
     'realistic-character-production',
     'sound-design-and-voiceover-editing',
     'blender-render-optimization',
-    'game-xr-asset-optimization'
+    'game-xr-asset-optimization',
+    'code-motion-design-direction',
+    'reel-retention-and-growth'
 )
 foreach ($name in $names) {
     $inputPath = Join-Path $source $name

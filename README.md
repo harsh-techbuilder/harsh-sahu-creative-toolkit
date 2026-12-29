@@ -1,6 +1,6 @@
 # Harsh Sahu Creative Toolkit
 
-A source-focused creative production toolkit for Blender, original animation, filmmaking, sound editing, and game/XR asset workflows. It contains twelve reusable, independently written Codex skills and a reproducible manual setup guide with direct vendor sources.
+A source-focused creative production toolkit for Blender, original animation, filmmaking, sound editing, and game/XR asset workflows. It contains fourteen reusable, independently written Codex skills and a reproducible manual setup guide with direct vendor sources.
 
 ## What's included
 
@@ -18,6 +18,8 @@ A source-focused creative production toolkit for Blender, original animation, fi
 | sound-design-and-voiceover-editing | Dialogue, authorized audio, effects and mix |
 | blender-render-optimization | Measured Eevee/Cycles performance, stable animation output |
 | game-xr-asset-optimization | Real-time geometry, textures, LODs and profiling |
+| code-motion-design-direction | Intentional art direction, fixed-clock code motion and rendered visual review |
+| reel-retention-and-growth | Hook/payoff, accessible captions, discovery and measured retention tests |
 
 ## Install the skills
 
@@ -35,7 +37,11 @@ Install without replacing existing skills:
 .\scripts\Install-ToolkitSkills.ps1
 ```
 
-The installer copies only the twelve known skill directories. Existing directories are skipped; it does not install applications, change Blender preferences, start services or access accounts. On another operating system, manually copy the twelve folders beneath `skills/` into your Codex skill directory. Restart or start a new Codex session to refresh discovery. Invocation examples are included in each skill's UI metadata.
+The installer copies only the fourteen known skill directories. Existing directories are skipped; it does not install applications, change Blender preferences, start services or access accounts. On another operating system, manually copy the fourteen folders beneath `skills/` into your Codex skill directory. Restart or start a new Codex session to refresh discovery. Invocation examples are included in each skill's UI metadata. For compatible Claude Code skills, copy each desired skill's SKILL.md into its own folder under the Claude personal skill directory (usually ~/.claude/skills); the Codex UI metadata is optional there.
+
+## Public inspiration and verification sources
+
+The [code-motion design direction](skills/code-motion-design-direction/SKILL.md) and [reel retention and growth](skills/reel-retention-and-growth/SKILL.md) workflows are original guidance inspired by two public creator posts ([coded motion design](https://www.instagram.com/p/DhLZjK6vt5e/), [reel growth techniques](https://www.instagram.com/p/De_U0HnPFNM/)). The creator's advertised gated skill was not acquired or copied. Growth hypotheses are checked against [Meta's Best Practices hub announcement](https://about.fb.com/news/2024/10/best-practices-education-hub-creators-instagram/), [Reels watch-time guidance](https://about.fb.com/news/2023/04/instagram-reels-trending-audio-and-gifts-updates/) and [Trial Reels guidance](https://about.fb.com/news/2024/12/trial-reels-try-content-non-followers-first-see-what-perfoms-best/). The workflows do not authorize posting, account changes or automatic trial sharing.
 
 ## Set up creative applications
 
