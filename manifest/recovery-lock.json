@@ -1,0 +1,338 @@
+{
+  "schema_version": 1,
+  "snapshot_date": "2026-12-29",
+  "purpose": "Reconstruct the previously tested optional Windows creative-tool setup using official sources. This is a dated compatibility snapshot, not a recommendation to ignore newer security updates.",
+  "automatic_artifacts": [
+    {
+      "id": "blender-5.3.0-win-x64",
+      "component": "Blender",
+      "version": "5.3.0",
+      "filename": "blender-5.3.0-windows-x64.zip",
+      "url": "https://download.blender.org/release/Blender5.3/blender-5.3.0-windows-x64.zip",
+      "bytes": 425299259,
+      "sha256": "3ac567a63d59d9934f7b9213bfb27ba05760e1fb366f8f55c381573ec3eabfa8",
+      "integrity_source": "https://download.blender.org/release/Blender5.3/blender-5.3.0.sha256",
+      "action": "extract-portable"
+    },
+    {
+      "id": "whisper-runtime-b5907-win-x64",
+      "component": "Whisper",
+      "version": "b5907",
+      "filename": "whisper-bin-x64-b5907.zip",
+      "url": "https://github.com/ggml-org/whisper.cpp/releases/download/b5907/whisper-bin-x64.zip",
+      "bytes": 9168428,
+      "sha256": "ecca07b277d943e9b9f4712856a144b857271a6b333104e511e1988e80db582b",
+      "integrity_source": "https://api.github.com/repos/ggml-org/whisper.cpp/releases/tags/b5907",
+      "action": "extract-portable"
+    },
+    {
+      "id": "whisper-tiny-multilingual",
+      "component": "Whisper",
+      "version": "tiny",
+      "filename": "ggml-tiny.bin",
+      "url": "https://huggingface.co/ggerganov/whisper.cpp/resolve/main/ggml-tiny.bin",
+      "bytes": 77691713,
+      "sha256": "be07e048e1e599ad46341c8d2a135645097a538221678b7acdd1b1919c6e1b21",
+      "integrity_source": "https://huggingface.co/ggerganov/whisper.cpp/blob/main/ggml-tiny.bin",
+      "action": "copy-verified-model"
+    },
+    {
+      "id": "mpfb",
+      "component": "PublicAddons",
+      "version": "2.0.18",
+      "filename": "add-on-mpfb-v2.0.18.zip",
+      "url": "https://extensions.blender.org/download/sha256:c075b3e9b94b8e5556a5f03f4653602d02ea306de08126e8f55ed6dee28a2dad/add-on-mpfb-v2.0.18.zip",
+      "bytes": 45956992,
+      "sha256": "c075b3e9b94b8e5556a5f03f4653602d02ea306de08126e8f55ed6dee28a2dad",
+      "integrity_source": "https://extensions.blender.org/download/sha256:c075b3e9b94b8e5556a5f03f4653602d02ea306de08126e8f55ed6dee28a2dad/add-on-mpfb-v2.0.18.zip",
+      "action": "download-only"
+    },
+    {
+      "id": "sapling_tree_gen",
+      "component": "PublicAddons",
+      "version": "1.3.4",
+      "filename": "add-on-sapling-tree-gen-v1.3.4.zip",
+      "url": "https://extensions.blender.org/download/sha256:159b559d6502fa5b730f40b4fda993aa5ad3e734efa932175eec36e8d2319ec1/add-on-sapling-tree-gen-v1.3.4.zip",
+      "bytes": 40597960,
+      "sha256": "159b559d6502fa5b730f40b4fda993aa5ad3e734efa932175eec36e8d2319ec1",
+      "integrity_source": "https://extensions.blender.org/download/sha256:159b559d6502fa5b730f40b4fda993aa5ad3e734efa932175eec36e8d2319ec1/add-on-sapling-tree-gen-v1.3.4.zip",
+      "action": "download-only"
+    },
+    {
+      "id": "extra_mesh_objects",
+      "component": "PublicAddons",
+      "version": "0.4.1",
+      "filename": "add-on-extra-mesh-objects-v0.4.1.zip",
+      "url": "https://extensions.blender.org/download/sha256:c85ce4bb2820d5af26b4dad66bf1a0fdeb4bfeffc668c5e4f098f1e416ed434b/add-on-extra-mesh-objects-v0.4.1.zip",
+      "bytes": 133442,
+      "sha256": "c85ce4bb2820d5af26b4dad66bf1a0fdeb4bfeffc668c5e4f098f1e416ed434b",
+      "integrity_source": "https://extensions.blender.org/download/sha256:c85ce4bb2820d5af26b4dad66bf1a0fdeb4bfeffc668c5e4f098f1e416ed434b/add-on-extra-mesh-objects-v0.4.1.zip",
+      "action": "download-only"
+    },
+    {
+      "id": "grease_pencil_tools",
+      "component": "PublicAddons",
+      "version": "2.3.1",
+      "filename": "add-on-grease-pencil-tools-v2.3.1.zip",
+      "url": "https://extensions.blender.org/download/sha256:25a5f385fa123ecf0b85129232f051c2f8a7b4030169f111c01f363e0ed0c08b/add-on-grease-pencil-tools-v2.3.1.zip",
+      "bytes": 52610,
+      "sha256": "25a5f385fa123ecf0b85129232f051c2f8a7b4030169f111c01f363e0ed0c08b",
+      "integrity_source": "https://extensions.blender.org/download/sha256:25a5f385fa123ecf0b85129232f051c2f8a7b4030169f111c01f363e0ed0c08b/add-on-grease-pencil-tools-v2.3.1.zip",
+      "action": "download-only"
+    },
+    {
+      "id": "scatter_objects",
+      "component": "PublicAddons",
+      "version": "0.2.0",
+      "filename": "add-on-scatter-objects-v0.2.0.zip",
+      "url": "https://extensions.blender.org/download/sha256:3fda488f56523b799e3937c802119f1da986391e193cb4d443177e6e132c764b/add-on-scatter-objects-v0.2.0.zip",
+      "bytes": 6876,
+      "sha256": "3fda488f56523b799e3937c802119f1da986391e193cb4d443177e6e132c764b",
+      "integrity_source": "https://extensions.blender.org/download/sha256:3fda488f56523b799e3937c802119f1da986391e193cb4d443177e6e132c764b/add-on-scatter-objects-v0.2.0.zip",
+      "action": "download-only"
+    },
+    {
+      "id": "retarget",
+      "component": "PublicAddons",
+      "version": "6.0.3",
+      "filename": "add-on-retarget-v6.0.3.zip",
+      "url": "https://extensions.blender.org/download/sha256:c947749f5701a8b7af22eab7ca0bba10f1775ca8f4705043f6f43096287a63d0/add-on-retarget-v6.0.3.zip",
+      "bytes": 295999,
+      "sha256": "c947749f5701a8b7af22eab7ca0bba10f1775ca8f4705043f6f43096287a63d0",
+      "integrity_source": "https://extensions.blender.org/download/sha256:c947749f5701a8b7af22eab7ca0bba10f1775ca8f4705043f6f43096287a63d0/add-on-retarget-v6.0.3.zip",
+      "action": "download-only"
+    },
+    {
+      "id": "looptools",
+      "component": "PublicAddons",
+      "version": "4.7.7",
+      "filename": "add-on-looptools-v4.7.7.zip",
+      "url": "https://extensions.blender.org/download/sha256:ff1ca3b3fff73094379da8b1fa2c1acbc9d88d26b7dfc73bb9de5941a6b50108/add-on-looptools-v4.7.7.zip",
+      "bytes": 30534,
+      "sha256": "ff1ca3b3fff73094379da8b1fa2c1acbc9d88d26b7dfc73bb9de5941a6b50108",
+      "integrity_source": "https://extensions.blender.org/download/sha256:ff1ca3b3fff73094379da8b1fa2c1acbc9d88d26b7dfc73bb9de5941a6b50108/add-on-looptools-v4.7.7.zip",
+      "action": "download-only"
+    }
+  ],
+  "hyperframes": {
+    "version": "0.10.81",
+    "source": "https://github.com/heygen-com/hyperframes",
+    "node_min": "22.19.0",
+    "node_tested": "24.22.0",
+    "package_manifest": "recovery/hyperframes/package.json",
+    "package_manifest_sha256": "119fcd40a7e52ac367599971ca636c91618f91f9b4c2e1b822e16b4766d90b68",
+    "package_lock": "recovery/hyperframes/package-lock.json",
+    "package_lock_sha256": "6c9766db019c4fff102087168420e7ccf1248472c81c207b0da53fe1a323033a",
+    "hyperframes_integrity": "sha512-uW2zfyerMzs4Qc3vp1ExfBRqVX5BfZiYKpMMKefIdCnUSrShOyNvYTI6oWQY+d38/iXQY/Xem+tzJjl+Bcu5pw==",
+    "gsap_version": "3.15.0",
+    "gsap_integrity": "sha512-dMW4CWBTUK1AEEDeZc1g4xpPGIrSf9fJF960qbTZmN/QwZIWY5wgliS6JWl9/25fpTGJrMRtSjGtOmPnfjZB+A==",
+    "chromium_tested": "158.0.8127.107",
+    "instructions": "npm ci verifies dependency integrity; optional first render uses official CLI browser ensure. No account or cloud rendering required."
+  },
+  "manual_tools": [
+    {
+      "name": "Easy Tree",
+      "tested_version": "1.0.1",
+      "source": "https://extensions.blender.org/add-ons/easy-tree/",
+      "notes": "Download from official release; locally observed Blender 5.3 RNA compatibility issue needed a local correction; do not claim stock updater works. Retest current version; no patched vendor source distributed.",
+      "observed_sha256": "9ba32029650173c303037155c629dd85953699dbd8e62bd5e71da6927c84a4ff",
+      "checksum_note": "Observed exact artifact digest from tested installation; check vendor provenance and package identity before comparing. A new release may differ."
+    },
+    {
+      "name": "AutoCam Free",
+      "tested_version": "2.1.1",
+      "source": "https://extensions.blender.org/add-ons/autocam/",
+      "notes": "Official release. Camera path and rig test passed.",
+      "observed_sha256": "fd2c865c1de709833864b2f89cede3e40386c3beab8326e3ccc2c925a9427073",
+      "checksum_note": "Observed exact artifact digest from tested installation; check vendor provenance and package identity before comparing. A new release may differ."
+    },
+    {
+      "name": "Relay",
+      "tested_version": "1.2.0",
+      "source": "https://extensions.hugemenace.co/relay",
+      "notes": "Official Windows extension; registration confirmed; optional usage stats off.",
+      "observed_sha256": "8d4f4b8184d72310aa2cf565a0047ea0f557a5c897ae1aaab106b17686e05565",
+      "checksum_note": "Observed exact artifact digest from tested installation; check vendor provenance and package identity before comparing. A new release may differ."
+    },
+    {
+      "name": "Select Pro",
+      "tested_version": "2.3.0",
+      "source": "https://extensions.hugemenace.co/select-pro",
+      "notes": "Official Windows extension; registration confirmed; optional usage stats off.",
+      "observed_sha256": "b30ef82ed779261636f6bdd4886b561d888a4b280f0773b61bbdff39e49433a6",
+      "checksum_note": "Observed exact artifact digest from tested installation; check vendor provenance and package identity before comparing. A new release may differ."
+    },
+    {
+      "name": "UVen",
+      "tested_version": "1.5.0",
+      "source": "https://extensions.hugemenace.co/uven",
+      "notes": "Official Windows extension; registration confirmed; optional usage stats off.",
+      "observed_sha256": "26048896ab9eb740bc1aec16a8e7e0fd5573fc8e09112a03b8425cc6c9c3080f",
+      "checksum_note": "Observed exact artifact digest from tested installation; check vendor provenance and package identity before comparing. A new release may differ."
+    },
+    {
+      "name": "AC9 Cloth Sim",
+      "tested_version": "0.8.0",
+      "source": "https://github.com/openfashion-labs/ac9_cloth_sim/releases",
+      "notes": "Full Windows ZIP; small CUDA allocation verified; alpha solver, no claim of production drape.",
+      "observed_sha256": "81899e499ab4b1ed2734fc98de2199e4f3e59c38522be80c873e1d8a05d7c4f7",
+      "checksum_note": "Observed exact artifact digest from tested installation; check vendor provenance and package identity before comparing. A new release may differ."
+    },
+    {
+      "name": "WildGrass Free",
+      "tested_version": "1.0.0",
+      "source": "https://www.patreon.com/jakubivanco3d/posts/wildgrass-free-179463094",
+      "notes": "Reacquire from creator via authorized access; growth preset tested; no package mirrored.",
+      "observed_sha256": "ba1ddb3e5c3a5471c2013fe1b192a8236a08cb9820ba897e31dbbb88d05e9d29",
+      "checksum_note": "Observed exact artifact digest from tested installation; check vendor provenance and package identity before comparing. A new release may differ."
+    },
+    {
+      "name": "WildFog Free",
+      "tested_version": "1.1.0",
+      "source": "https://www.patreon.com/jakubivanco3d/posts/wildfog-free-fog-179464508",
+      "notes": "Reacquire creator package; scoped fog test.",
+      "observed_sha256": "03027e6a8c105cbc7f88e7c683d9c81e5a66b13c2fb504284daac3ab0d9fc623",
+      "checksum_note": "Observed exact artifact digest from tested installation; check vendor provenance and package identity before comparing. A new release may differ."
+    },
+    {
+      "name": "WildWater Free",
+      "tested_version": "1.0.0",
+      "source": "https://www.patreon.com/jakubivanco3d/posts/wildwater-free-179464834",
+      "notes": "Reacquire creator package; scoped water mesh test.",
+      "observed_sha256": "49b6f94cfa37be41ea8a0c618cf132791118d248f680d900d573d2667d36f440",
+      "checksum_note": "Observed exact artifact digest from tested installation; check vendor provenance and package identity before comparing. A new release may differ."
+    },
+    {
+      "name": "WildClouds Free",
+      "tested_version": "1.0.0",
+      "source": "https://www.patreon.com/jakubivanco3d/posts/wildclouds-free-179465207",
+      "notes": "Reacquire creator package; draft cloud test only.",
+      "observed_sha256": "1db4ee6e0e0870337ef31d0efde24bf4e6629cfab82b6004830299f98e2fbb2a",
+      "checksum_note": "Observed exact artifact digest from tested installation; check vendor provenance and package identity before comparing. A new release may differ."
+    },
+    {
+      "name": "Paint System",
+      "tested_version": "2.1.19",
+      "source": "https://extensions.blender.org/add-ons/paint-system/",
+      "notes": "Exact reviewed upstream archive and license already bundled in assets/vendor/paint-system.",
+      "observed_sha256": "6c97bdea5913a134af5da7844cfc425e6ca0fbe9fa2f370904da17c008eb5ab2",
+      "checksum_note": "Observed exact artifact digest from tested installation; check vendor provenance and package identity before comparing. A new release may differ."
+    },
+    {
+      "name": "Blendkit",
+      "tested_version": "3.22.0-261228",
+      "source": "https://www.blendkit.com/get-blendkit/",
+      "notes": "Mutable official add-on URL; account sign-in and asset licenses separate. If version differs, do not compare against an old hash.",
+      "observed_sha256": "26d5f75dc8cb71e5d6c9c12da2fa170fe9c8965d9681ece3dbe1e388b4d7372b",
+      "checksum_note": "Observed exact artifact digest from tested installation; check vendor provenance and package identity before comparing. A new release may differ."
+    },
+    {
+      "name": "Poliigon",
+      "tested_version": "1.17",
+      "source": "https://help.poliigon.com/en/articles/6342599-poliigon-blender-addon",
+      "notes": "Current official add-on and free account sign-in manually; raw assets not redistributable."
+    },
+    {
+      "name": "Blender MCP",
+      "tested_version": "2.5.0",
+      "source": "https://github.com/ahujasid/mcp-for-blender",
+      "notes": "Restore official local-only MCP configuration using current vendor instructions. Previous live 12-tool test passed; do not expose listener remotely."
+    },
+    {
+      "name": "Blender Bridge",
+      "tested_version": "1.1.4",
+      "source": "https://github.com/Blender-Bridge/blender-bridge/releases",
+      "notes": "Unsigned Windows installer verified against published digest; proprietary. User must approve installation/sign-in/trial if eligible; do not assume new trial after reinstall.",
+      "observed_sha256": "8208d87a7077319a98fab4782be0e27d934801ef0e35d0e8715bbe878179b26f",
+      "checksum_note": "Observed exact artifact digest from tested installation; check vendor provenance and package identity before comparing. A new release may differ."
+    },
+    {
+      "name": "KeenTools Blender Pack",
+      "tested_version": "2026.4.0",
+      "source": "https://keentools.io/download/facebuilder-for-blender",
+      "notes": "15-day trial or subscription with separate terms; user must accept EULA and choose to activate. Match Core version.",
+      "observed_sha256": "47915150bc17fc3ed4a4dd77be95de1c2c00a36ba84dda5ac0f0e45dbd54ee42",
+      "checksum_note": "Observed exact artifact digest from tested installation; check vendor provenance and package identity before comparing. A new release may differ."
+    },
+    {
+      "name": "KeenTools Core Windows",
+      "tested_version": "2026.4.0",
+      "source": "https://keentools.io/download/core",
+      "notes": "Matching proprietary Core. No reactivation or license reset workaround.",
+      "observed_sha256": "2fde1efda5ae9625dfc0e9f649c3d8a2c4f15eb3966bf8f91ed1612a474540b5",
+      "checksum_note": "Observed exact artifact digest from tested installation; check vendor provenance and package identity before comparing. A new release may differ."
+    },
+    {
+      "name": "Material Maker",
+      "tested_version": "1.8",
+      "source": "https://materialmaker.org/",
+      "notes": "Install directly or verified WinGet package RodZill4.MaterialMaker. No account used."
+    },
+    {
+      "name": "Cap",
+      "tested_version": "0.5.7",
+      "source": "https://github.com/CapSoftware/Cap/releases",
+      "notes": "Install directly or verified WinGet package CapSoftware.Cap. Recording consent required."
+    },
+    {
+      "name": "AppFlowy",
+      "tested_version": "0.16.0",
+      "source": "https://github.com/AppFlowy-IO/AppFlowy/releases",
+      "notes": "Install directly or verified WinGet package AppFlowy.AppFlowy. Restore data separately from private backup."
+    },
+    {
+      "name": "GNM source",
+      "tested_version": "69a73d4e70c0daacdb2af9e71cc8e52260868781",
+      "source": "https://github.com/google/GNM",
+      "notes": "Official source commit tested with isolated Python 3.12 CPU runtime and official shape/prediction models; see recovery guide. Apache-2.0 source; verify terms of each official model checkpoint."
+    },
+    {
+      "name": "GNM Shape V4 head",
+      "tested_version": "v4_0",
+      "source": "https://github.com/google/GNM",
+      "notes": "Exact 53,838,789-byte official model cache after download; verify upstream model terms separately.",
+      "observed_sha256": "89bfb586614cf9baf7afbbe552877d6e96ea9d1877117fb8d01ebca0b0a2fc44",
+      "checksum_note": "Observed exact artifact digest from tested installation; check vendor provenance and package identity before comparing. A new release may differ."
+    },
+    {
+      "name": "GNM GLR lightweight",
+      "tested_version": "v4_0 edge_xxs",
+      "source": "https://huggingface.co/google/glr-v4",
+      "notes": "Official landmark checkpoint (33,359,088 bytes). Local CPU prediction verified.",
+      "observed_sha256": "3bc19356b095dd4973e9781c771eb0838787f7dc5c3e1544b56c7670d01cb174",
+      "checksum_note": "Observed exact artifact digest from tested installation; check vendor provenance and package identity before comparing. A new release may differ."
+    },
+    {
+      "name": "GNM GMR mesh",
+      "tested_version": "v4_0 vit_large",
+      "source": "https://huggingface.co/google/gmr-v4",
+      "notes": "Official mesh checkpoint 1,872,660,656 bytes; CPU direct inference and 50-step fitting tested. Not a lightweight download.",
+      "observed_sha256": "6ad55f8ce0404940b7ac1da758ec7a663f7b433de20f6d3146c41506ddf7e877",
+      "checksum_note": "Observed exact artifact digest from tested installation; check vendor provenance and package identity before comparing. A new release may differ."
+    },
+    {
+      "name": "FFmpeg",
+      "tested_version": "9.1",
+      "source": "https://ffmpeg.org/download.html",
+      "notes": "Windows official project links to trusted Gyan builds; existing FFmpeg 9.1 verified. Install separately, ensure PATH."
+    },
+    {
+      "name": "Node.js",
+      "tested_version": "24.22.0",
+      "source": "https://nodejs.org/en/download",
+      "notes": "HyperFrames requires Node 22.19+; 24.22.0 tested. Install official supported version separately."
+    },
+    {
+      "name": "Unity",
+      "tested_version": "6000.7.0f1",
+      "source": "https://unity.com/download",
+      "notes": "Use Unity Hub account and exact Editor version recorded per project, install XR/OpenXR packages separately from project lock."
+    },
+    {
+      "name": "Comic Shader and other creator assets",
+      "tested_version": "creator versions vary",
+      "source": "https://tawansunflower.gumroad.com/l/comic",
+      "notes": "Use official creator links in asset catalog; account/claim/terms apply; raw files are not bundled."
+    }
+  ]
+}

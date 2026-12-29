@@ -21,6 +21,10 @@ A source-focused creative production toolkit for Blender, original animation, fi
 | code-motion-design-direction | Intentional art direction, fixed-clock code motion and rendered visual review |
 | reel-retention-and-growth | Hook/payoff, accessible captions, discovery and measured retention tests |
 
+## Restore after data loss or on a new system
+
+Start with the [portable recovery guide](docs/RECOVERY.md) and the dated [recovery/version lock](manifest/recovery-lock.json). The optional Windows [recovery script](scripts/Restore-CreativeToolkit.ps1) previews by default; select components and explicitly add `-Apply` to restore original skills, verified portable Blender, public extension archives, HyperFrames, or Whisper CPU. It never automatically activates paid tools, trial licenses, accounts, or cloud services. The GNM CPU exporter and tested dependency-version list are also provided as a manual recovery recipe. Existing files are preserved. Vendor packages, personal projects, private footage and account data are not recoverable from this public repository; maintain a separate private backup.
+
 ## Install the skills
 
 Prerequisites: a Codex installation and Windows PowerShell 5.1+ or PowerShell 7. Default location is `$CODEX_HOME/skills` if configured, otherwise `~/.codex/skills`.

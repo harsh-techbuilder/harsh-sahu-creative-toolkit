@@ -5,6 +5,7 @@ import json
 import re
 import sys
 import zipfile
+from urllib.parse import urlparse
 
 ROOT = Path(__file__).resolve().parents[1]
 NAMES = ["blender-production-toolkit","cinematic-action-animation","multiplayer-game-prototyping","cinematic-script-and-storyboard","2d-animation-production","facial-animation-and-lip-sync","motion-capture-and-retargeting","vfx-and-compositing","realistic-character-production","sound-design-and-voiceover-editing","blender-render-optimization","game-xr-asset-optimization", "code-motion-design-direction", "reel-retention-and-growth"]
@@ -59,8 +60,64 @@ def verify_vendor(vendor, errors):
         # The archive is an exact, upstream-published source ZIP. Its public author
         # contact and copyright information are intentionally preserved unmodified.
 
+def verify_recovery(errors):
+    """Check the optional recovery snapshot for pinned official artifacts."""
+    lock = json.loads((ROOT / "manifest/recovery-lock.json").read_text(encoding="utf-8"))
+    expected = {"blender-5.3.0-win-x64", "whisper-runtime-b5907-win-x64", "whisper-tiny-multilingual",
+                "mpfb", "sapling_tree_gen", "extra_mesh_objects", "grease_pencil_tools",
+                "scatter_objects", "retarget", "looptools"}
+    trusted = {"download.blender.org", "github.com", "huggingface.co", "extensions.blender.org"}
+    ids, filenames = set(), set()
+    for item in lock["automatic_artifacts"]:
+        name, aid = item["filename"], item["id"]
+        u = urlparse(item["url"])
+        if (not name or name in filenames or aid in ids or PurePosixPath(name).name != name
+            or "\\" in name or ":" in name or u.scheme != "https" or u.hostname not in trusted
+            or u.username or u.password or u.query
+            or not re.fullmatch(r"[a-f0-9]{64}", item["sha256"])
+            or not isinstance(item["bytes"], int) or item["bytes"] <= 0
+            or not item["integrity_source"].startswith("https://")
+            or item["component"] not in {"Blender", "Whisper", "PublicAddons"}
+            or item["action"] not in {"extract-portable", "copy-verified-model", "download-only"}):
+            errors.append(f"Invalid recovery artifact: {aid}")
+        ids.add(aid)
+        filenames.add(name)
+    if lock["schema_version"] != 1 or ids != expected:
+        errors.append("Recovery lock inventory mismatch.")
+    for item in lock["manual_tools"]:
+        if not item.get("source", "").startswith("https://") or not item.get("tested_version") or not item.get("notes"):
+            errors.append("Manual recovery reference incomplete.")
+        if "observed_sha256" in item and not re.fullmatch(r"[a-f0-9]{64}", item["observed_sha256"]):
+            errors.append("Invalid observed package hash.")
+    hf = lock["hyperframes"]
+    expected_paths = {"package_manifest": "recovery/hyperframes/package.json",
+                      "package_lock": "recovery/hyperframes/package-lock.json"}
+    for key, value in expected_paths.items():
+        if hf[key] != value or hashlib.sha256((ROOT / value).read_bytes()).hexdigest() != hf[f"{key}_sha256"]:
+            errors.append(f"HyperFrames recovery lock digest mismatch: {key}")
+    package = json.loads((ROOT / expected_paths["package_manifest"]).read_text(encoding="utf-8"))
+    npm = json.loads((ROOT / expected_paths["package_lock"]).read_text(encoding="utf-8"))
+    if package["dependencies"] != {"hyperframes": hf["version"], "gsap": hf["gsap_version"]}:
+        errors.append("HyperFrames direct dependency mismatch.")
+    for name, item in npm["packages"].items():
+        if not name:
+            continue
+        u = urlparse(item.get("resolved", ""))
+        if u.scheme != "https" or u.hostname != "registry.npmjs.org" or u.query or u.username or u.password or not item.get("integrity", "").startswith("sha512-"):
+            errors.append(f"Unpinned or non-public registry package: {name}")
+    for name, ver, digest in (("hyperframes", hf["version"], hf["hyperframes_integrity"]), ("gsap", hf["gsap_version"], hf["gsap_integrity"])):
+        entry = npm["packages"].get("node_modules/" + name, {})
+        if entry.get("version") != ver or entry.get("integrity") != digest:
+            errors.append(f"Direct npm dependency lock mismatch: {name}")
+    req = json.loads((ROOT / "recovery/gnm/requirements-win-py312.json").read_text(encoding="utf-8"))["packages"]
+    if len(req) != 62 or not all(re.fullmatch(r"[A-Za-z0-9_.-]+==[A-Za-z0-9_.+!-]+", x) for x in req):
+        errors.append("Invalid GNM dated package-version snapshot.")
+    compile((ROOT / "recovery/gnm/gnm_photo_export.py").read_text(encoding="utf-8"), "gnm_photo_export.py", "exec")
+
+
 def main():
     errors = []
+    verify_recovery(errors)
     actual = {p.name for p in (ROOT / "skills").iterdir() if p.is_dir()}
     if actual != set(NAMES):
         errors.append(f"Skill inventory differs: {sorted(actual ^ set(NAMES))}")
@@ -166,6 +223,7 @@ def main():
         return 1
     print(f"Validated {len(NAMES)} skill folders, {len(manifest['tools'])} upstream tool links, and {len(all_entries)} asset catalog entries.")
     print("One exact upstream archive, 17 CC0 binary files, licenses, CRC/hash, file limits and common disclosure checks passed.")
+    print("Recovery lock, public source provenance, npm integrity and GNM version snapshot passed.")
     return 0
 
 if __name__ == "__main__":
