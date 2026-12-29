@@ -48,3 +48,6 @@ For a licensed asset library or creator-released file, obtain it directly throug
 - For paid features, check current license and price; the setup guide never authorizes a purchase or subscription.
 
 Optional skill invocation: `$blender-production-toolkit`, `$realistic-character-production`, `$facial-animation-and-lip-sync`, `$blender-render-optimization`. Choose the most relevant skills; not all are needed per project.
+### Poliigon library recovery (account-based)
+
+Install the official [Blender add-on](https://www.poliigon.com/blender) and sign in through the vendor flow. The 1.17.0 add-on was verified on Blender 5.3 with an authenticated asset library and all eight free catalog assets marked owned and zero-credit. For repeatable recovery, use the vendor links under `docs/ASSET_CATALOG.md`, select 2K where available for lower VRAM use, and set a dedicated asset library folder. Download only assets the account is entitled to; do not store account tokens, license keys, proprietary asset ZIPs or raw marketplace files in this public toolkit. Verify that downloads finish before using them in a scene.
