@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "description": "Five reviewed extension releases, six verified official CC0 asset files, and 18 other source-linked listings. Four Wild archives and restricted creator downloads remain linked only; unmodified Paint System and six explicitly CC0 files are included.",
+  "description": "Five reviewed extension releases, six verified Blendkit CC0 files, four Poly Haven CC0 asset entries (11 exact binary files, including dependencies), and 18 other source-linked listings. Four Wild archives and restricted creator downloads remain linked only; unmodified Paint System and 17 explicitly CC0 files are included.",
   "assets": [
     {
       "name": "WildGrass Free",
@@ -359,6 +359,155 @@
       "license_listing": "Poliigon Free License",
       "distribution": "link-only",
       "redistribution_note": "Allows use in personal/commercial finished works under license; raw textures/models/HDRIs must not be publicly redistributed or repackaged."
+    },
+    {
+      "name": "Mossy Forest HDRI",
+      "creator": "Greg Zaal / Poly Haven",
+      "purpose": "Soft woodland environmental lighting.",
+      "source": "https://polyhaven.com/a/mossy_forest",
+      "asset_id": "mossy_forest",
+      "license_listing": "CC0-1.0",
+      "license_evidence": "https://polyhaven.com/license ; https://creativecommons.org/publicdomain/zero/1.0/",
+      "distribution": "unmodified-polyhaven-cc0-asset",
+      "redistribution_note": "Exact publisher downloads. Commercial use and redistribution permitted under CC0; copies are unmodified and source authors credited.",
+      "source_download_resolution": "1k",
+      "files_api": "https://api.polyhaven.com/files/mossy_forest",
+      "verification": "Blender 5.3: loaded 1024 x 512 floating-point HDRI.",
+      "file_count": 1,
+      "total_bytes": 1928894,
+      "files": [
+        {
+          "repo_path": "assets/vendor/polyhaven-cc0/mossy_forest/mossy_forest_1k.hdr",
+          "download_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/mossy_forest_1k.hdr",
+          "bytes": 1928894,
+          "md5": "6fe9187425e83905a00f32a75a4690db",
+          "sha256": "bd67c263fe6aa7264ecbede9d4078f0d4dff26b2fb4bed1815c471635da4c323"
+        }
+      ]
+    },
+    {
+      "name": "Mossy Rock PBR",
+      "creator": "Rob Tuytel / Poly Haven",
+      "purpose": "Weathered rock, moss and natural stone PBR material.",
+      "source": "https://polyhaven.com/a/mossy_rock",
+      "asset_id": "mossy_rock",
+      "license_listing": "CC0-1.0",
+      "license_evidence": "https://polyhaven.com/license ; https://creativecommons.org/publicdomain/zero/1.0/",
+      "distribution": "unmodified-polyhaven-cc0-asset",
+      "redistribution_note": "Exact publisher downloads. Commercial use and redistribution permitted under CC0; copies are unmodified and source authors credited.",
+      "source_download_resolution": "1k",
+      "files_api": "https://api.polyhaven.com/files/mossy_rock",
+      "verification": "Blender 5.3: 13-node material and all four 1024 x 1024 textures loaded; no linked libraries or text blocks.",
+      "file_count": 5,
+      "total_bytes": 6363370,
+      "files": [
+        {
+          "repo_path": "assets/vendor/polyhaven-cc0/mossy_rock/mossy_rock_1k.blend",
+          "download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/blend/1k/mossy_rock/mossy_rock_1k.blend",
+          "bytes": 216137,
+          "md5": "326bf11d9b56d61e960a025e5430aeb1",
+          "sha256": "184a24d157be961e077035cc6ce3e2d2b6416d0b723f17eb0e5ed8b8e2462c4b"
+        },
+        {
+          "repo_path": "assets/vendor/polyhaven-cc0/mossy_rock/textures/mossy_rock_diff_1k.jpg",
+          "download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/mossy_rock/mossy_rock_diff_1k.jpg",
+          "bytes": 1124438,
+          "md5": "a57fbbf55269eb64f8d40708fe3af26c",
+          "sha256": "4dbf37f1b0465c9c8914213163923be159716f5b97fb6946437b6c5e143ef540"
+        },
+        {
+          "repo_path": "assets/vendor/polyhaven-cc0/mossy_rock/textures/mossy_rock_disp_1k.png",
+          "download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/mossy_rock/mossy_rock_disp_1k.png",
+          "bytes": 1848751,
+          "md5": "117f7a728bd4909adcf730206047c672",
+          "sha256": "fa0d663a55bd984bfc91426b2466a6cdac2b60756abe74b31129b35abd65462e"
+        },
+        {
+          "repo_path": "assets/vendor/polyhaven-cc0/mossy_rock/textures/mossy_rock_nor_gl_1k.exr",
+          "download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/1k/mossy_rock/mossy_rock_nor_gl_1k.exr",
+          "bytes": 2114642,
+          "md5": "4f319fdbd26955130924573d2256ee2f",
+          "sha256": "d942cc9b391a8ee3c4a4d05f092c568c8eb7e356b707440d7396320c6096840c"
+        },
+        {
+          "repo_path": "assets/vendor/polyhaven-cc0/mossy_rock/textures/mossy_rock_rough_1k.exr",
+          "download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/exr/1k/mossy_rock/mossy_rock_rough_1k.exr",
+          "bytes": 1059402,
+          "md5": "c513b9747d2fc01aa2eca82d1d0d3787",
+          "sha256": "653463a87417e152db836106303b0d5b24f7d96065b04c60cd77e94a7bfabb2c"
+        }
+      ]
+    },
+    {
+      "name": "Rock Moss Set 01",
+      "creator": "Kless Gyzen / Poly Haven",
+      "purpose": "Six weathered forest rock meshes for landscape scenes.",
+      "source": "https://polyhaven.com/a/rock_moss_set_01",
+      "asset_id": "rock_moss_set_01",
+      "license_listing": "CC0-1.0",
+      "license_evidence": "https://polyhaven.com/license ; https://creativecommons.org/publicdomain/zero/1.0/",
+      "distribution": "unmodified-polyhaven-cc0-asset",
+      "redistribution_note": "Exact publisher downloads. Commercial use and redistribution permitted under CC0; copies are unmodified and source authors credited.",
+      "source_download_resolution": "1k",
+      "files_api": "https://api.polyhaven.com/files/rock_moss_set_01",
+      "verification": "Blender 5.3: six meshes (31,548 vertices), all three 1K maps and the Monks Forest HDRI loaded. Original upstream dormant glTF export text block is preserved; no auto-execution or linked libraries.",
+      "file_count": 4,
+      "total_bytes": 4520582,
+      "files": [
+        {
+          "repo_path": "assets/vendor/polyhaven-cc0/rock_moss_set_01/rock_moss_set_01_1k.blend",
+          "download_url": "https://dl.polyhaven.org/file/ph-assets/Models/blend/1k/rock_moss_set_01/rock_moss_set_01_1k.blend",
+          "bytes": 2697968,
+          "md5": "8e45da22c52aa6d1f2cc685d56591065",
+          "sha256": "ca584d6e9b00405666d2ada80ab9065b3f84a52f22de1972fb9da46fe9bbc9f3"
+        },
+        {
+          "repo_path": "assets/vendor/polyhaven-cc0/rock_moss_set_01/textures/rock_moss_set_01_diff_1k.jpg",
+          "download_url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/rock_moss_set_01/rock_moss_set_01_diff_1k.jpg",
+          "bytes": 168099,
+          "md5": "b8742301e6b4bc5683d2de712e83f772",
+          "sha256": "40cea65d8aa4ee73a93b04af19963834d061eee9779c3fc2c1cba76eef812ccc"
+        },
+        {
+          "repo_path": "assets/vendor/polyhaven-cc0/rock_moss_set_01/textures/rock_moss_set_01_nor_gl_1k.exr",
+          "download_url": "https://dl.polyhaven.org/file/ph-assets/Models/exr/1k/rock_moss_set_01/rock_moss_set_01_nor_gl_1k.exr",
+          "bytes": 1571891,
+          "md5": "6dc88738e972c3fbbaf1ccb3480b96cb",
+          "sha256": "d86555deabb910ed82b2b770d852ba5aa931d373689ff7ae028574c7b310be99"
+        },
+        {
+          "repo_path": "assets/vendor/polyhaven-cc0/rock_moss_set_01/textures/rock_moss_set_01_rough_1k.jpg",
+          "download_url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/rock_moss_set_01/rock_moss_set_01_rough_1k.jpg",
+          "bytes": 82624,
+          "md5": "ed9d8a2c863262f76f881346e8047c6a",
+          "sha256": "4d6ec46623abd8e2cdb855f59c7ce31873ad61b36b60e4de579e9e776a497c6b"
+        }
+      ]
+    },
+    {
+      "name": "Monk's Forest HDRI",
+      "creator": "Greg Zaal / Poly Haven",
+      "purpose": "Forest environmental lighting and original Rock Moss Set 01 world dependency.",
+      "source": "https://polyhaven.com/a/monks_forest",
+      "asset_id": "monks_forest",
+      "license_listing": "CC0-1.0",
+      "license_evidence": "https://polyhaven.com/license ; https://creativecommons.org/publicdomain/zero/1.0/",
+      "distribution": "unmodified-polyhaven-cc0-asset",
+      "redistribution_note": "Exact publisher downloads. Commercial use and redistribution permitted under CC0; copies are unmodified and source authors credited.",
+      "source_download_resolution": "1k",
+      "files_api": "https://api.polyhaven.com/files/monks_forest",
+      "verification": "Blender 5.3: 1024 x 512 HDRI loaded through the rock project world.",
+      "file_count": 1,
+      "total_bytes": 1928394,
+      "files": [
+        {
+          "repo_path": "assets/vendor/polyhaven-cc0/textures/monks_forest_1k.hdr",
+          "download_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/monks_forest_1k.hdr",
+          "bytes": 1928394,
+          "md5": "ee0aa7afd992a39d9cf71993f5713167",
+          "sha256": "366a42c7ef9a68175ddd388845fca5431af8ee0459e86f429a92d0b33f44de7f"
+        }
+      ]
     }
   ]
 }

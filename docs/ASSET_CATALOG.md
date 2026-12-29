@@ -56,3 +56,16 @@ Six exact Blendkit CC0 releases are included unmodified. Creator, public source,
 | [Reclaimed Dutch Bond Brick Wall Texture](https://www.poliigon.com/texture/reclaimed-dutch-bond-brick-wall-texture/8320) | Poliigon | Poliigon Free License | Weathered bricks for abandoned structures. | Link only |
 | [Small Rocks on Dirt Texture](https://www.poliigon.com/texture/small-rocks-on-dirt-texture/7006) | Poliigon | Poliigon Free License | Pebbles and dirt for paths and riverbanks. | Link only |
 | [Monstera Deliciosa Plant Potted Plant Model](https://www.poliigon.com/model/monstera-deliciosa-plant-potted-plant-model/4452) | Poliigon | Poliigon Free License | Indoor foliage in school and architecture. | Link only |
+
+## Poly Haven: verified CC0 assets
+
+Four assets, comprising eleven exact 1K files (14,741,240 bytes), are included unchanged. The [Poly Haven asset license](https://polyhaven.com/license) permits commercial use and redistribution under CC0. The [official API](https://polyhaven.com/our-api) provides file sizes and MD5; the [manifest](../manifest/assets.json) pins each MD5, SHA-256, byte size, and official download URL. Use the repository folder structure intact to keep Blender relative image links working. Open downloaded Blend files with auto-run disabled. The rock set preserves a dormant upstream glTF-export script; it need not be executed. Two Blend files, textures and both HDRIs opened successfully in Blender 5.3.
+
+| Asset | Author | Purpose | Local files |
+|---|---|---|---|
+| [Mossy Forest HDRI](https://polyhaven.com/a/mossy_forest) | Greg Zaal | Soft woodland environmental lighting. | [1 files](../assets/vendor/polyhaven-cc0/mossy_forest/mossy_forest_1k.hdr) |
+| [Mossy Rock PBR](https://polyhaven.com/a/mossy_rock) | Rob Tuytel | Weathered rock, moss and natural stone PBR material. | [5 files](../assets/vendor/polyhaven-cc0/mossy_rock/mossy_rock_1k.blend) |
+| [Rock Moss Set 01](https://polyhaven.com/a/rock_moss_set_01) | Kless Gyzen | Six weathered forest rock meshes for landscape scenes. | [4 files](../assets/vendor/polyhaven-cc0/rock_moss_set_01/rock_moss_set_01_1k.blend) |
+| [Monk's Forest HDRI](https://polyhaven.com/a/monks_forest) | Greg Zaal | Forest environmental lighting and original Rock Moss Set 01 world dependency. | [1 files](../assets/vendor/polyhaven-cc0/textures/monks_forest_1k.hdr) |
+
+See [attribution and dependency details](../assets/vendor/polyhaven-cc0/ATTRIBUTION.md).

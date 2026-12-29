@@ -25,6 +25,9 @@ This guide is a recipe, not an unattended installer. It does not require externa
 | Local AI connection | Blender MCP or Blender Bridge | Verify expected local connection in a disposable scene; test an action |
 | Parametric head | GNM Head | Use upstream CPU shape example and export a synthetic neutral mesh; photo fitting requires separate verification |
 | Documentation/timelapse | Cap, AppFlowy | Record a short non-private sample and inspect playback; create a sample task board |
+| Code motion graphics | HyperFrames and FFmpeg | Render a silent original vertical shot, verify frame count and check opening, middle and closing frames |
+| Captions | whisper.cpp (small CPU model), FFmpeg | Transcribe synthetic speech locally, verify transcript and subtitle timing before use |
+| Environment materials | Poly Haven | Select official CC0 HDRIs, PBR materials and models; validate dependencies and GPU memory |
 
 ## 3. External tools and AI models
 

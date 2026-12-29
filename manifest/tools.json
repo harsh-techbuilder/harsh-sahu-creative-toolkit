@@ -242,6 +242,55 @@
       "source": "https://extensions.blender.org/add-ons/paint-system/versions/?page=1",
       "license_note": "GPL-3.0-or-later; see manifest/assets.json for separate asset terms and distribution decision.",
       "verification": "Blender 5.3 paint material/shader group smoke test passed."
+    },
+    {
+      "name": "HyperFrames",
+      "purpose": "Code-native timeline and motion graphics rendering",
+      "source": "https://github.com/heygen-com/hyperframes",
+      "license_note": "Apache-2.0 project; install the official npm package and use original or authorized media.",
+      "verification": "Official npm 0.10.81; 3-second original silent 360x640 H.264 clip at 24 FPS (72 frames) completed; lint passed."
+    },
+    {
+      "name": "whisper.cpp",
+      "purpose": "Local CPU-capable speech transcription and captions",
+      "source": "https://github.com/ggml-org/whisper.cpp",
+      "license_note": "MIT code; check model provenance and license, never distribute private media.",
+      "verification": "Official Windows CPU b5907, multilingual Tiny checkpoint; synthetic 6.2-second original speech produced exact transcript and matching SRT."
+    },
+    {
+      "name": "FFmpeg",
+      "purpose": "Local edit, trim, media inspection and export",
+      "source": "https://ffmpeg.org/",
+      "license_note": "GPL or LGPL depending on binary build; obtain from a trusted build provider.",
+      "verification": "Existing FFmpeg 9.1 used to verify render and synthetic audio."
+    },
+    {
+      "name": "Poly Haven",
+      "purpose": "CC0 HDRIs, textures and 3D models",
+      "source": "https://polyhaven.com/",
+      "license_note": "CC0 assets per https://polyhaven.com/license; API terms separately apply.",
+      "verification": "Four official CC0 assets; raw files hash verified and Blender 5.3 opened HDRIs, PBR material and rock set with dependencies."
+    },
+    {
+      "name": "MapAnything",
+      "purpose": "Optional multiview scene reconstruction; high memory",
+      "source": "https://github.com/facebookresearch/map-anything",
+      "license_note": "Apache code and separate checkpoints; commercial Apache checkpoint and research-only variant differ. Large checkpoint deferred on 4GB VRAM.",
+      "verification": "Official Apache commercial checkpoint is 4.91 GB; CPU path documented but excluded from lightweight local setup."
+    },
+    {
+      "name": "Hunyuan3D",
+      "purpose": "Optional image-to-3D generation on suitable GPU",
+      "source": "https://github.com/Tencent-Hunyuan/Hunyuan3D-2.1",
+      "license_note": "Custom Tencent model license including territory/output restrictions; defer on 4GB VRAM.",
+      "verification": "Published 2.0 and 2.1 GPU memory requirements exceed 4 GB; not installed."
+    },
+    {
+      "name": "UniRig",
+      "purpose": "Optional automatic rig estimation and skinning",
+      "source": "https://github.com/VAST-AI-Research/UniRig",
+      "license_note": "MIT repository; official model requirements specify at least 8GB CUDA VRAM; verify checkpoint terms.",
+      "verification": "Published minimum 8 GB CUDA VRAM; not installed."
     }
   ]
 }
